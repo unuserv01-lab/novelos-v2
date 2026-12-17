@@ -1,0 +1,52 @@
+PERINTAH UNTUK MUSE — BANGUN DAN UJI WRITER v2 (PUISI DULU, NOVEL SESUDAH)
+Dari: Tuan (disusun bersama Claude) | 8 Des 2026
+Dokumen ini berdiri sendiri. Dua dokumen pendamping: "Writer Puisi v2 - Spesifikasi" dan "Writer Novel v2 - Kerangka". Claude yang menulis spesifikasinya. Tugasmu: membangun persis sesuai spesifikasi, lalu menguji dan melapor. Dilarang mengubah isi spesifikasi atau mengarang bagian [ISI TUAN].
+
+ATURAN KERAS
+1. Semua angka dihitung SKRIP dari file, dengan path skrip + output. Tidak ada angka dari ingatan.
+2. Catat tiap langkah di jejak-langkah.md segera setelah selesai (waktu WIB, apa, path bukti, PASS/FAIL/TIDAK DIJALANKAN).
+3. Langkah gagal atau tidak bisa dijalankan: BERHENTI dan lapor. Dilarang improvisasi atau mengganti metode diam-diam.
+4. Protokol dan ambang dibekukan (hash sha256) SEBELUM menulis atau melihat hasil. Dilarang diubah setelah melihat hasil.
+5. Writer, Penguji, Verifikator = agen berbeda, konteks bersih.
+6. Dilarang kata "berhasil/konvergen/siap" tanpa angka.
+7. Hold-out puisi (#6, #10, #14, #19, #21, #22, #24, #26) DILARANG masuk prompt Writer apa pun. Verifikator memeriksa ini lewat prompt yang tersimpan.
+8. Draf lama DeepSeek (120 puisi) disimpan sebagai arsip; jangan dihapus atau diubah.
+
+TAHAP 1 — PUISI (kerjakan berurutan)
+
+1-1. Bangun alat ukur.
+ Skrip menghitung dari 26 puisi asli: laju per 1.000 kata dan proporsi puisi untuk penanda di bagian 5 spesifikasi (Juwita, Tuhan, hujan/senja/malam ini, kau tahu, maka, pelan, bukankah, barangkali/mungkin, kosakata religius spesifik, kematian/kekerasan tubuh, kosakata sains) + panjang baris. Tulis `batas.md` (batas atas = 1,5 x laju asli, plus batas per-6-puisi dari spesifikasi). Skrip yang sama dijalankan pada draf lama sebagai pembanding, dan hasilnya harus mereproduksi angka diagnosis di bagian 1 spesifikasi (selisih definisi dijelaskan).
+ Bukti: skrip, batas.md, tabel perbandingan asli vs draf lama.
+
+1-2. Bangun Writer v2 persis sesuai bagian 8 spesifikasi.
+ Rakitan prompt per puisi dengan seed contoh yang dicatat. Kolam contoh = 16 puisi di bagian 9. Simpan prompt persis tiap panggilan.
+ Bukti: kode perakit, contoh 3 prompt lengkap, daftar seed.
+
+1-3. Bekukan protokol uji.
+ Tulis `protokol-uji-puisi.md`: topik uji (sama untuk semua lengan), cara pengambilan sampel, aturan penilaian, ambang, dan sha256-nya di jejak-langkah.md. Isi minimal:
+ - Lengan K (asli): 8 puisi hold-out.
+ - Lengan A (lama): 8 puisi dari draf DeepSeek, diambil acak dengan seed, dari topik yang sama dengan lengan B.
+ - Lengan B (v2): 8 puisi dari Writer v2 untuk 8 topik/konsep tersebut, tiap topik 3 kandidat, kandidat terbaik dipilih SKRIP (yang paling sedikit melanggar batas.md; bila seri, acak dengan seed), BUKAN dipilih agen.
+ - Tuan membaca 24 puisi tanpa label, urutan diacak, memberi: (i) tebakan asli/buatan, (ii) skor 1-5 "terasa Achmad Rival". Kunci dalam file terpisah.
+ - Ambang yang dibekukan: rata-rata skor B >= rata-rata skor A + 1,0, dan skrip menyatakan semua puisi B dalam batas.md. Penilaian model penguji (konteks bersih, diberi 5 puisi asli kolam contoh sebagai rujukan, menebak asli/buatan) dijalankan sebagai informasi tambahan, BUKAN gerbang.
+ Bukti: protokol-uji-puisi.md + hash.
+
+1-4. Jalankan.
+ Tulis lengan B. Revisi bertarget maksimal 1 putaran, hanya untuk pelanggaran batas.md. Cek skrip: batas penanda, panjang, belokan penutup (rubrik tertulis oleh Verifikator), keragaman sudut dan bentuk (distribusi bagian 7).
+ Bukti: 24 puisi + laporan skrip + prompt tersimpan.
+
+1-5. Verifikator terpisah.
+ Memeriksa dengan PASS/FAIL: (a) hold-out tidak masuk prompt mana pun; (b) angka dihitung ulang; (c) pemilihan kandidat dilakukan skrip; (d) protokol tidak berubah sejak hash; (e) tidak ada "Tuhan" generik / penjelasan langkah demi langkah di B menurut rubrik.
+ Bukti: laporan verifikator.
+
+1-6. Paket untuk Tuan.
+ `BACA-BUTA-TUAN.md` (24 puisi acak tanpa label, format isian skor), `KUNCI-JANGAN-DIBUKA.md` terpisah, `LAPORAN-1-HALAMAN.md` (Langkah | Dilakukan | Bukti | Hasil, angka apa adanya termasuk yang gagal), tabel penanda per lengan vs batas.md. Setelah Tuan mengisi skor, skrip menghitung hasil dan melaporkan lolos/gagal terhadap ambang beku.
+
+TAHAP 2 — NOVEL (hanya setelah Tuan bilang "lanjut")
+Gunakan "Writer Novel v2 - Kerangka". Muse TIDAK mengisi [ISI TUAN]. Tanyakan ke Tuan: narasi suara narator (komponen 1) dan 3-5 paragraf contoh prosa (komponen 2). Setelah itu jalankan prosedur per buku di kerangka, dengan perintah 4b yang sudah ada (ledger adegan, batas penanda, kontinuitas, protokol pertukaran + A/B). Kerangka ini berlaku untuk semua novel berikutnya; buku baru cukup mengisi komponen [ISI TUAN] dan setting bible.
+
+JIKA GAGAL
+Lapor gagal dengan analisis per puisi/giliran yang menurunkan skor. JANGAN mengulang sampai lulus dan JANGAN menyetel prompt lalu menjalankan ulang. Berhenti dan tunggu Tuan.
+
+FORMAT LAPORAN KE TUAN
+Pesan pendek: hasil tiap gerbang (angka dan lolos/gagal), langkah yang TIDAK dijalankan, path ke paket baca-buta. Tanpa rekap proses.

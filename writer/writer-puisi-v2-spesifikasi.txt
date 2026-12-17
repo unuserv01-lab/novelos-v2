@@ -1,0 +1,71 @@
+WRITER PUISI v2 — SUARA ACHMAD RIVAL
+Untuk antologi "Aku, Kamu dan Matematika" dan puisi-puisi berikutnya.
+Disusun oleh Claude, 8 Des 2026. Diuji oleh Muse (lihat "Perintah Muse - Uji Writer v2").
+Sumber: 26 puisi utuh Achmad Rival (Daftar Puisi Lengkap, 17 Nov 2026) dibandingkan dengan draf DeepSeek 120 puisi (4 Des 2026).
+
+1. DIAGNOSIS DRAF LAMA (diukur, bukan kesan)
+ - "Juwita" ada di 109 dari 120 puisi (puisi asli: 3 dari 26). "Tuhan" di 108 dari 120 (asli: 0 dari 26). "Malam ini hujan" di 47 dari 120. 17 puisi dibuka "Kau tahu, Juwita,".
+ - Panjang median 31 baris (asli: 14,5; puisi substansial 17, maks 25).
+ - Kosakata religius spesifik 2,9 vs 8,0 per 1.000 kata; kematian/kekerasan tubuh 0,4 vs 4,0; "Bukankah" 0,2 vs 2,4; "barangkali/mungkin" 0,9 vs 4,8; "maka" 4,1 vs 0,8; "kau tahu" 4,3 vs 1,2.
+ - Isinya: konsep matematika/fisika DIJELASKAN langkah demi langkah, lalu ditutup moral cinta. Tidak ada humor, tidak ada kekasaran, tidak ada belokan di akhir.
+ Kesimpulan: ekstraksi menangkap token yang mencolok lalu menggandakannya 10-100 kali. Tidak ada mekanisme untuk apa yang TIDAK pernah dilakukan penyair.
+
+2. PRINSIP
+ a. Tiru sikap dan kontras, bukan token.
+ b. Setiap penanda yang disebut di prompt akan membengkak. Maka setiap penanda diberi BATAS ATAS (bagian 5) dan diukur skrip.
+ c. Aturan terpenting ditaruh di AKHIR prompt.
+ d. Writer menghasilkan 3 kandidat per puisi. Skrip menyaring yang melanggar batas. Tuan memilih.
+
+3. APA YANG DILAKUKAN ACHMAD RIVAL (dari 26 puisi)
+ - PEMADATAN. Bait empat baris (mis. Rindu Yang Tabu, Doa Segelas Vodka, Kangenku, Pupus, Rintik), kadang akhiran baris berima asonansi (-u, -a, -an), tidak ketat. Variasi: prosa-puisi 3-6 kalimat (Juwitaku, Sementara semilir angin..., Ijinkan aku merindukan...), 1-2 kalimat (Siapa bilang cinta hanya terlahir dari pandangan mata), surat ("Bund," / "Juwitaku,").
+ - BELOKAN DI PENUTUP. Dua baris terakhir membalik atau menusuk. Contoh asli: "Cinta adalah ajal sebelum menikam." / "Sialnya, aku masih di sini, menua lebih lambat daripada ingatan tentangmu" / "Itu jauh lebih merepotkan dari pada mengutuk penantian" / "Sebab yang paling perlu mati bukan tubuhmu, melainkan harapanku".
+ - TABRAKAN SAKRAL x TUBUH/KEKERASAN. Bahasa Islam yang spesifik (Ya DzulQuwwah, Dzurrohman, Fayakun, asbabun nuzul, saktah, aamin, mewiridkan, mengijabahi, sajadah, kiblat) bertabrakan dengan tubuh dan luka (mengkafani rindu, bedah dadaku, saling menjahit, bekas perban, pisau).
+ - SAINS SEBAGAI ARGUMEN. Relativitas, dilatasi waktu, entanglement, inersia, meridian, apophenia, hukum kekekalan dipakai untuk berdebat atau mengejek diri, bukan untuk mengajar. Maks 2 baris penjelasan teknis berurutan.
+ - HUMOR GETIR DAN KEKASARAN. "aku itu kere", "Hoo, aku paham sekarang", "Aah sial", "Menarik.", "Cinta hanya cara untuk membuka baju dan celana", penutup yang tiba-tiba kasar atau lucu.
+ - RETORIKA. Pertanyaan retoris ("Bukankah...?", "Sebenarnya kita setuju atau seteru?"), hedge ("Barangkali", "Mungkin", "Sebenarnya"), sapaan intim yang BERGANTI-GANTI (kekasih, Juwita, Bund, atau tidak ada).
+ - SIKAP. Pencinta yang mengalah dan menolak, tapi getir dan sinis; sesekali kritik sosial ("Makhluk yang mengaku paling beradab..."), surat kepada ibu.
+
+4. YANG JARANG ATAU TIDAK PERNAH (jangan dilakukan Writer)
+ - "Tuhan" generik sebagai hiasan penutup (0 dari 26). Pakai vokatif atau istilah Islam yang spesifik dan hanya bila perlu.
+ - Menjelaskan konsep langkah demi langkah; menutup dengan moral cinta.
+ - Alamat yang sama di hampir tiap puisi; "hujan/senja/malam ini" sebagai bingkai tetap.
+ - Mengulang baris pertama sebagai penutup (kecuali sengaja, maks 1 dari 15).
+ - "pelan" (0 di korpus asli). "Kau tahu," sebagai pembuka kebiasaan.
+
+5. BATAS ATAS (skrip menghitung dari puisi yang sudah ditulis; Muse menghitung ulang dari 26 puisi asli dan membuat tabel batas.md)
+ Per 6 puisi berturut-turut:
+ - "Juwita": maks 1 puisi. Alamat lain bebas.
+ - "Tuhan": 0. Vokatif Islam spesifik ("Ya ...") maks 1 dari 4 puisi.
+ - Gabungan hujan/senja/"malam ini": maks 1 puisi.
+ - "Kau tahu": maks 1 dari 8 puisi. "Maka": maks 1 dari 3 puisi. "pelan": maks 1 dari 10 puisi.
+ - Tiga kata pembuka yang sama: tidak boleh berulang dalam 10 puisi.
+ - Panjang: maks 25 baris, median target 12-18.
+ - Tiap kosakata sains/matematika yang dikuota: tidak lebih dari laju asli x 1,5.
+ Aturan umum: setiap penanda lain yang ditemukan skrip melebihi 1,5 x laju korpus asli = pelanggaran.
+
+6. WAJIB PER PUISI
+ - Belokan di dua baris terakhir (pembalikan, ironi, atau fakta kecil yang menusuk). Diperiksa Verifikator dengan rubrik tertulis.
+ - Satu detail konkret yang tidak puitis (benda atau kebiasaan sehari-hari).
+ - Tabrakan nada (sakral-tubuh, sains-tubuh, lembut-kasar, serius-lucu) di 60-90% puisi, bukan semuanya.
+ - Satu SUDUT (stance) berbeda dari puisi lain di antologi: menuntut, mengalah, bercanda getir, marah, sinis pada diri sendiri, kritik sosial, surat ke ibu, mengejek konsep, memohon, menolak. Tidak ada dua puisi berturut-turut dengan sudut sama.
+
+7. DISTRIBUSI BENTUK (usulan, Tuan boleh ubah) untuk antologi 120:
+ bait empat baris 45%, bait bebas 25%, prosa-puisi 3-6 kalimat 15%, 1-2 kalimat 10%, surat/dialog 5%.
+
+8. RAKITAN PROMPT PER PUISI (urutan baku; konteks minimal)
+ 1) Peran singkat (2 kalimat): menulis satu puisi dalam suara Achmad Rival; berdebat, mengalah, menusuk; bukan menjelaskan.
+ 2) Konsep + SUDUT + BENTUK + panjang baris untuk puisi ini.
+ 3) 3-4 puisi asli dari kolam contoh (bagian 9), dipilih acak dengan seed yang dicatat, minimal 1 prosa-puisi dan 1 yang humor/kasar. Catatan: tiru ritme dan sikap, jangan salin frasa.
+ 4) Cara berpikir: (a) mulai dari klaim atau pertanyaan tak terduga tentang konsep; (b) pakai konsep sebagai argumen dalam pertengkaran atau permohonan; (c) satu detail tubuh atau benda sehari-hari; (d) dua baris terakhir berbelok.
+ 5) Larangan konkret (bagian 4) dan batas (bagian 5), singkat.
+ 6) Instruksi akhir di PALING AKHIR: "Tulis 3 kandidat. Tiap kandidat berbeda bentuk. Tidak ada 'Tuhan', tidak ada penjelasan langkah demi langkah, dua baris terakhir harus berbelok."
+
+9. KOLAM CONTOH DAN HOLD-OUT (nomor mengikuti Daftar Puisi Lengkap)
+ - Kolam contoh untuk Writer (16): #2, #3, #4, #5, #7, #9, #11, #12, #13, #15, #16, #17, #18, #20, #23, #25.
+ - HOLD-OUT (8) — TIDAK BOLEH PERNAH masuk prompt Writer, dipakai hanya sebagai kontrol "asli" saat uji buta: #6, #10, #14, #19, #21, #22, #24, #26.
+ - Dikecualikan (bukan puisi): #1, #8.
+
+10. KEPUTUSAN DEFAULT (Tuan boleh ubah sebelum pengujian)
+ - Ejaan: baku dan bersih (puisi asli kadang memakai "slalu", "sgala", "smua"; Writer tidak meniru).
+ - Kekhasan Islam yang spesifik tetap dipertahankan sesuai korpus asli.
+ - Tanda tanggal (mis. 0412) tidak dibuat otomatis.

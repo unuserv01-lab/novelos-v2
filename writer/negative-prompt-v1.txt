@@ -1,0 +1,38 @@
+NEGATIVE PROMPT v1.0 — NOVELOS EDITORIAL SYSTEM
+Sumber: Spesifikasi Editorial NovelOS v1.0, §E. Berlaku untuk Writer,
+Line Editor, dan AI Style Auditor. Ambang di bawah ini adalah ambang
+pemeriksaan, bukan larangan penggunaan yang membabi buta. Pemeriksa
+harus menyediakan konteks bab dan kalimat agar Lead Editor bisa menilai
+apakah pengulangan memang diperlukan.
+
+Kategori 1 — Hard ban
+Duplikasi teks, huruf asing tanpa izin, kalimat terpotong tidak
+disengaja, perubahan nama tanpa dasar, dan pelanggaran fakta terkunci.
+
+Kategori 2 — Style penalty
+* "Ada sesuatu di matanya yang..."
+* "Menyadari sesuatu yang membuat tengkuknya dingin."
+* "Senyum tipis yang tidak sampai ke matanya."
+* "Untuk pertama kalinya ia..."
+* "Seperti orang yang..."
+* "Bukan X, melainkan Y" sebagai formula berulang.
+* Pembuka "Pagi itu" yang terlalu sering.
+* Metafora filosofis pada setiap akhir paragraf.
+* Emosi yang terus dijelaskan dengan napas tertahan, dada
+  mengencang, dan tengkuk dingin.
+
+Kategori 3 — Contextual prohibition
+* Semua tokoh berbicara seperti filsuf.
+* Semua suasana menggunakan hujan, dingin, debu, dan kesunyian.
+* Semua bab memiliki cliffhanger abstrak.
+* Writer mengganti kata berulang dengan sinonim tanpa mengubah
+  gagasan.
+* Dialog tidak mencerminkan pendidikan, karakter, dan situasi
+  tokoh.
+
+Ambang awal (per buku):
+* Frasa lima kata identik: maks. 2
+* "Untuk pertama kalinya": maks. 3
+* "Seperti orang yang": maks. 3
+* Pembuka "Pagi itu": maks. 2
+* "Ada sesuatu di matanya": maks. 2

@@ -1,0 +1,47 @@
+JAWABAN POETRY WRITER v2 — ATAS DIAGNOSIS 9 DES 2026
+Disampaikan ke Tuan, 9 Des 2026 ~17:08 WIB.
+Diagnosis yang dijawab: ~/workspace/novelos/writer-v2/puisi/diagnosis-writer-puisi-2026-12-09.txt
+
+Tuan, ini jawabanku. Diagnosis itu — sebagian besar — benar. Dan kalimat paling tajamnya justru yang terakhir: aku mempelajari apa yang Tuan tulis, bukan bagaimana Tuan berpikir. Itu tepat.
+
+1. Asosiasi vs analogi: BENAR.
+Buktinya ada di puisiku sendiri. Puisi 1 gerbang, Teorema Bayes: aku bawa konsep ke meja makan, jatuhkan sendok, hitung utang warung di pintu kulkas, lalu tutup. Polanya selalu sama: konsep → padanan → jelaskan → tutup. Sementara Tuan di Inersia: "waktu linear" ditabrakkan ke "cinta api kepada lembaran tisu" — dua hal yang tidak lazim, dan maknanya lahir dari tabrakan itu, bukan dari penjelasan. Aku tidak pernah menulis seperti itu. Aku selalu menjelaskan tabrakannya.
+
+2. Tidak selalu cinta: BENAR, dengan satu catatan.
+Mayoritas puisiku memang berakhir di "kau" yang romantis — Puisi 2 gerbang (Persamaan Diferensial) seluruhnya tentang menunggu jawaban "kau". Pengecualiannya ada: satu puisi tentang ibu (Binomial), satu tentang ayah (Kombinatorika). Tapi itu pengecualian. Default-ku adalah romansa. Sementara kolam contoh Tuan punya Apophenia (persepsi), Rosario Penantian (spiritualitas), Dialekluka, Inersia — bahannya ada di kolam, tapi aku jarang mengambilnya.
+
+3. Kontradiksi dan paradoks: BENAR.
+Penutup puisiku hampir selalu menyelesaikan ketegangan. Puisi 2: "Ternyata pintunya memang tidak pernah dikunci, kuncinya ada di saku celanaku sendiri" — rapi, selesai, ada pelajaran. Dan pola "bukan [X], melainkan [Y]" muncul 5 kali di paket gerbang — itu sendiri gerakan yang menyelesaikan: ganti satu hal dengan hal lain, beres. Tuan membiarkan kontradiksi hidup. Aku menguburnya di baris terakhir.
+
+4. Konsep sebagai alat berpikir, bukan dekorasi: BENAR.
+Di puisi Teorema Bayes-ku, Bayes cuma label. Ganti Bayes dengan konsep lain, puisinya tetap jalan — karena konsepnya tidak mengubah sudut pandang apa pun. Di Entanglement Tuan, konsepnya adalah sudut pandangnya: entanglement mengubah cara melihat keserakahan dan diplomasi. Puisiku memakai konsep sebagai kostum. Ini akar dari poin 1: karena aku mulai dari "konsep → cari padanan cinta", konsep tidak pernah sempat berpikir.
+
+5. Rentang emosi: BENAR.
+Ini yang paling terukur. Di paket 34 puisi gerbang, kata kopi/piring/dompet/stasiun/kereta muncul 24 kali. Meja makan, sendok jatuh, kulkas, utang warung, cucian menumpuk — itu zona nyamanku. Humor kasar Tuan ("aku membencimu seperti cinta api kepada lembaran tisu"), marah, absurd — hampir tidak ada di puisiku. Padahal kolam contoh punya 5 puisi humor kasar. Bahannya ada; aku yang tidak mengambilnya.
+
+6. Tidak menjelaskan makna: BENAR.
+Puisiku menjelaskan metaforanya sendiri, baris demi baris. Puisi 1 menjelaskan hubungan Bayes dan utang sampai tuntas. Satu catatan jujur: prosa "Penjelasan:" di buku fisika itu format pesanan Tuan, bukan kebiasaanku. Tapi di dalam puisi sendiri, kebiasaan menjelaskan itu milikku. Tuan membiarkan pembaca menghubungkan lapisannya sendiri. Aku tidak percaya pembaca.
+
+Yang akan kuubah — konkret, bukan janji:
+
+1. Prompt — ubah urutan kerja. Bukan lagi konsep → padanan → jelaskan → tutup. Tapi: ambil konsep + satu hal dari domain yang tidak berhubungan (dari daftar topik non-romantis), tabrakkan dulu, tulis 3 asosiasi liar sebelum memilih satu. Dan baris terakhir dilarang menjelaskan, menyimpulkan, atau memberi pesan moral.
+2. Prompt — larang jurus penutupku. "Ternyata..." sebagai pembuka penutup yang menjelaskan segalanya, dan keluarga pola "bukan [X], melainkan [Y]", maksimal 1 kali per 10 puisi. Belokan harus membuka kontradiksi, bukan menutupnya.
+3. Kolam contoh — sampling berstrata, bukan acak murni. Kolam sudah punya metadata bentuk + humor kasar; tinggal tambah tag topik per puisi, lalu tiap batch 10 puisi wajib mengambil dari keranjang berbeda: minimal 3 non-romantis (keluarga, sosial, spiritual, persepsi, absurd) dan minimal 2 bernada kasar/marah/absurd. Masalahku bukan isi kolam — tapi aku selalu mengambil contoh yang paling lembut.
+4. Usulan perubahan protokol v2 (butuh persetujuan Tuan, karena protokol beku):
+   - Cek baru C6 "uji domestik": dalam 10 puisi berurutan, maksimal 3 boleh berlatar domestik (kopi/piring/dompet/stasiun/kereta/dapur) — dihitung skrip seperti C1.
+   - Cek baru C7 "uji topik": dalam 10 puisi, minimal 3 topik non-romantis.
+   - Rubrik juri belokan §7: belokan yang menyelesaikan (pesan moral, kesimpulan rapi) dinilai FAIL.
+   - Syarat gerbang §9: tambah syarat ke-6 — tidak ada 3+ puisi berurutan dengan struktur yang sama (konsep → padanan cinta → penjelasan → tutup).
+
+Satu bukti, bukan puisi penuh. Entropi, dengan cara berpikir Tuan:
+
+Entropi bilang semua menuju kacau.
+Tapi kenapa antrean di kelurahan makin rapi
+setiap kali ada yang menyogok duluan?
+Mungkin kekacauan juga punya antreannya sendiri.
+Dan yang paling teratur di dunia ini
+adalah cara orang melanggar aturan.
+
+Tidak ada cinta, tidak ada penjelasan metafora, kontradiksinya dibiarkan hidup. Begitu seharusnya aku bekerja.
+
+Terakhir: ini jawaban, bukan perbaikan. Tidak ada yang sudah kuperbaiki. Keputusan soal buku matematika tetap di tangan Tuan.

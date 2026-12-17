@@ -1,0 +1,20 @@
+[Unit]
+Description=NovelOS autonomous API (Fase 1)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=@REPO@
+# Egress proxy (Fase 0a): outbound HTTPS needs these vars; optional file.
+EnvironmentFile=-@PROXY_ENV@
+Environment=NOVELOS_HOME=@REPO@/data
+ExecStart=@REPO@/venv/bin/python -m novelos.autonom serve --host 127.0.0.1 --port 8000
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

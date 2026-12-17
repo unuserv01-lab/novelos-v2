@@ -1,0 +1,23 @@
+[Unit]
+Description=NovelOS autonomous worker (Fase 1)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=@REPO@
+# Egress proxy (Fase 0a): outbound HTTPS needs these vars; optional file.
+EnvironmentFile=-@PROXY_ENV@
+# 30 Nov 2026 (Tuan, spec v2): teks via Lebrel. v3: Lebrel adalah satu-satunya
+# text provider — tidak ada fallback offline.
+Environment=NOVELOS_TEXT_PROVIDER=lebrel
+Environment=NOVELOS_HOME=@REPO@/data
+ExecStart=@REPO@/venv/bin/python -m novelos.autonom worker
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

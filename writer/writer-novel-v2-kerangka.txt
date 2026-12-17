@@ -1,0 +1,34 @@
+WRITER NOVEL v2 — KERANGKA UNTUK SEMUA NOVEL NOVELOS
+Disusun oleh Claude, 8 Des 2026. Dipakai ulang untuk tiap buku; bagian bertanda [ISI TUAN] diisi per buku dan TIDAK BOLEH dikarang Muse.
+Dasar: temuan audit Buku 1-10, Buku 13, pilot v1, dan perbandingan puisi Achmad Rival vs draf DeepSeek.
+
+PRINSIP
+ - Suara ditetapkan saat MENULIS. Loop revisi hanya untuk fakta dan kesalahan; revisi per kalimat tidak bisa mengubah suara.
+ - Apa pun yang disebut di prompt membengkak (pilot v1: "maka" 2 -> 140 per 10.000 kata). Maka setiap penanda punya batas atas relatif ke korpus rujukan, diukur skrip.
+ - Konteks Writer minimal. Aturan terpenting di AKHIR prompt.
+ - Prompt MENULIS dan prompt REVISI dipisah. Kontrak revisi anchor (format edit) bukan bagian prompt menulis.
+
+KOMPONEN PROMPT (urutan baku)
+1. SUARA NARATOR [ISI TUAN]. Jawab: sudut pandang dan jaraknya; register narasi (baku/lisan); seberapa dalam masuk ke pikiran tokoh; apa yang TIDAK pernah dijelaskan narator; sumber metafora (dari dunia buku ini, bukan generik); ritme kalimat. Tulis sebagai perilaku, bukan sifat ("narator tidak pernah menjelaskan maksud diam"), bukan "gaya puitis".
+2. CONTOH PROSA [ISI TUAN]. 3-5 paragraf (300-500 kata) yang ditulis Tuan dengan suara yang diinginkan. Dua dipakai per panggilan, dirotasi. Catatan: tiru ritme dan sikap, jangan salin frasa. Puisi Tuan tidak dipakai langsung sebagai contoh prosa; sensibilitasnya (tabrakan sakral x tubuh, sains sebagai argumen, belokan di penutup, humor getir) diambil sebagai kontras.
+3. PASANGAN SEBELUM/SESUDAH (5-10 pasang). Kalimat generik nyata dari draf lama -> versi yang Tuan mau. Menggantikan daftar larangan panjang.
+4. KARTU TOKOH. Dari: apa yang diinginkan, ditakuti, disembunyikan, apa yang diperhatikan; sosiolek (jabatan, pendidikan, daerah). Pola kalimat boleh dicatat sebagai DESKRIPSI dengan BATAS ATAS, bukan kewajiban. Dilarang template ("Kalau..., maka..." di tiap giliran).
+5. NIAT ADEGAN. Tujuan, konflik antar keinginan, apa yang berubah, penutup yang konkret (tindakan atau benda; bukan angka telanjang, aforisme, atau "jam terus bergerak").
+6. DETAIL SPESIFIK. Tiga detail konkret per adegan dari setting bible buku, termasuk satu yang tidak berguna untuk plot.
+7. ATURAN DIALOG. Orang menyela, menjawab menyamping, tidak saling mengulang kata ("jawaban gema" maks 1 per bab), tidak menjelaskan sesuatu yang sama-sama diketahui, nama sapaan jarang.
+8. LARANGAN V2 (keluarga pola, batas relatif ke korpus rujukan):
+ - "untuk pertama kali(nya)", "seperti orang yang", "sesuatu di/yang", keluarga "di + bagian tubuh"
+ - gaze gabungan (menatap/memandang/melirik/menoleh), lambat gabungan (pelan/perlahan/hati-hati/dengan tenang), perumpamaan (seperti/seolah/bagai)
+ - rantai "Ia tidak ..." berturut-turut; kalimat pendek "Bukan X."; konstruksi "bukan X, melainkan Y"
+ - tanya-jawab-sendiri di narasi ("Ia menunggu? Tidak.")
+ - narator menjelaskan makna ("Kalimat itu bukan tentang ...", "Diamnya adalah ...")
+ - penutup bab ritual; adegan hitungan/aritmetika sebagai pengganti konflik
+9. KONTEKS YANG DIMASUKKAN: hanya kartu tokoh yang ada di adegan, bagian buku-fakta yang relevan, kuota ringkas, spesifikasi bab, dan ledger adegan. Buku-fakta penuh TIDAK dimasukkan.
+
+PROSEDUR PER BUKU (dijalankan Muse; keluaran dicek Tuan)
+ 1. Tuan mengisi komponen 1 dan 2 (dan 3 bila ada).
+ 2. Skrip ekstraksi KONTRAS: bandingkan laju token/pola antara tulisan Tuan dan korpus "generik" (Buku 1-10 NovelOS lama). Tabel tiga kolom: sering, jarang, tidak pernah, dengan laju. Batas atas tiap penanda = 1,5 x laju Tuan. Token yang di korpus generik jauh lebih tinggi daripada di tulisan Tuan = daftar hindari.
+ 3. Rakit prompt sesuai komponen. Simpan prompt persis.
+ 4. Pilot 2 bab (Pos Gerbang Timur atau adegan baru) dengan tiga lengan: A = prompt lama yang sudah dikoreksi, B = prompt v2 lengkap, K = Buku 1 sebagai kontrol.
+ 5. Uji: pemeriksa kode, kuota/batas penanda (skrip), kontinuitas terhadap ledger, uji logika benda, blind test pertukaran (profil kepribadian saja), A/B generik >= 15 dari 20, baca-buta Tuan.
+ 6. Hanya bila B lebih baik daripada A dengan margin yang sudah dibekukan, v2 dipakai untuk buku itu.

@@ -1,0 +1,55 @@
+// Firestore rules for the NovelOS mailbox (SPEC v2 §4.9).
+//
+// HOW TO APPLY (Firebase console → Firestore Database → Rules):
+//   1. Enable Authentication (Email/Password + Google) and create Tuan's
+//      user. Copy the user's UID from Authentication → Users.
+//   2. Replace TUAN_UID below (2 places) with that UID.
+//   3. Paste this file and Publish.
+//   4. Do NOT enable App Check enforcement for Firestore yet: the app
+//      cannot produce Play Integrity tokens until an Android OAuth client
+//      exists for com.aistudio.novelos.rvlsmx. Enforcement now would lock
+//      the app out. Auth-UID rules are the lock until then.
+//
+// The VM worker uses the service account (Admin SDK), which bypasses
+// these rules — so `allow update/delete: if false` below only binds the
+// app, not the worker. The worker marks commands processed; the app never
+// writes to the mirror.
+
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Commands from the app. Only Tuan, only the bridge actions
+    // (v2: buat_proyek, jeda, lanjut, revisi_episode, kill_switch_global,
+    //  start, approve, reject, pause; v3 adds buat_konsep,
+    //  kembangkan_konsep; v3.2 adds manhwa_frame_prompts), and the
+    //  document id must equal the command_id inside — so a retry can
+    //  never duplicate one.
+    match /novelos_mailbox/{commandId} {
+      allow read: if request.auth != null
+        && request.auth.uid == "VGk0vzMPFNQBKz1s8K6KuXZ6D4A2";
+      allow create: if request.auth != null
+        && request.auth.uid == "VGk0vzMPFNQBKz1s8K6KuXZ6D4A2"
+        && request.resource.data.command_id == commandId
+        && request.resource.data.action in [
+          "buat_proyek", "jeda", "lanjut", "revisi_episode",
+          "kill_switch_global", "start", "approve", "reject", "pause",
+          "buat_konsep", "kembangkan_konsep", "manhwa_frame_prompts"
+        ];
+      allow update, delete: if false;
+    }
+
+    // Results mirrored by the VM. Read-only for Tuan; only the server writes.
+    match /novelos_mirror/{docId} {
+      allow read: if request.auth != null
+        && request.auth.uid == "VGk0vzMPFNQBKz1s8K6KuXZ6D4A2";
+      allow write: if false;
+    }
+
+    // Nothing else is reachable from the app.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "ep003-buku-pensil",
+  "name": "Satu Soal, Tiga Cara — Buku dan Pensil (3x + 2y = 46, x + 2y = 22)",
+  "genre": "education",
+  "project_type": "explainer",
+  "characters": [],
+  "locations": [],
+  "bible": {
+    "lore": "Matematika rumit dijelaskan pakai analogi sederhana. Satu soal, tiga cara.",
+    "style": "2D flat illustration on off-white paper: Doni, a 10-year-old boy in an orange t-shirt and small orange cap; Dina, a 10-year-old girl in a blue dress with two blue pigtails; whiteboard equations, vertical 9:16",
+    "timeline": [],
+    "world_rules": [
+      "Setiap soal punya tepat tiga cara penyelesaian.",
+      "Setiap langkah matematika harus bisa diverifikasi ulang dari soalnya."
+    ]
+  }
+}
