@@ -1,0 +1,97 @@
+{
+  "ruleset": "vertical-id/1.0",
+  "episodeId": "peron-01",
+  "version": 1,
+  "score": 75.2,
+  "decision": "fail",
+  "categories": [
+    {
+      "key": "readability",
+      "weight": 25,
+      "score": 68
+    },
+    {
+      "key": "composition",
+      "weight": 25,
+      "score": 40
+    },
+    {
+      "key": "continuity",
+      "weight": 20,
+      "score": 100
+    },
+    {
+      "key": "rhythm",
+      "weight": 15,
+      "score": 88
+    },
+    {
+      "key": "fidelity",
+      "weight": 15,
+      "score": 100
+    }
+  ],
+  "findings": [
+    {
+      "id": "P002:FONT:T01:1",
+      "code": "FONT",
+      "panelId": "P002",
+      "category": "readability",
+      "severity": "major",
+      "title": "Huruf terlalu kecil",
+      "evidence": "24 px pada lebar 1080 px ≈ 8.0 px pada 360 px",
+      "impact": "Pembaca ponsel sulit membaca.",
+      "recommendation": "Naikkan ke 36 px dan periksa kembali pemenggalan.",
+      "fix": "review",
+      "bubbleId": "T01",
+      "box": {
+        "x": 0.09,
+        "y": 0.56,
+        "w": 0.34,
+        "h": 0.15
+      }
+    },
+    {
+      "id": "P004:OCCLUSION:T01:2",
+      "code": "OCCLUSION",
+      "panelId": "P004",
+      "category": "composition",
+      "severity": "critical",
+      "title": "Teks menutup aksi",
+      "evidence": "93% zona action tertutup T01",
+      "impact": "Titik penting gambar tersembunyi.",
+      "recommendation": "Seret balon menjauh dari zona merah dan tinjau hasilnya.",
+      "fix": "review",
+      "bubbleId": "T01",
+      "box": {
+        "x": 0.59,
+        "y": 0.34,
+        "w": 0.32,
+        "h": 0.14
+      }
+    },
+    {
+      "id": "P005:HOLD:-:3",
+      "code": "HOLD",
+      "panelId": "P005",
+      "category": "rhythm",
+      "severity": "minor",
+      "title": "Jeda terlalu pendek",
+      "evidence": "36 px dari minimum 160 px",
+      "impact": "Revelasi berikutnya muncul terlalu cepat.",
+      "recommendation": "Ubah jarak setelah panel ke 160 px.",
+      "fix": "safe"
+    }
+  ],
+  "pending": [],
+  "uncovered": [],
+  "unapproved": [
+    "P001",
+    "P002",
+    "P003",
+    "P004",
+    "P005",
+    "P006"
+  ],
+  "ready": false
+}

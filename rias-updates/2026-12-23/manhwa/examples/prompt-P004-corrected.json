@@ -1,0 +1,25 @@
+{
+  "recipe": "prompt-v1",
+  "conflicts": [],
+  "episodeId": "peron-01",
+  "episodeVersion": 4,
+  "panelId": "P004",
+  "panelVersion": 2,
+  "sceneId": "SC01",
+  "beatIds": [
+    "B04"
+  ],
+  "characterRefs": [
+    "Lila-v1 · bob hitam, jas hujan kuning"
+  ],
+  "locationRef": "Stasiun Kota · peron 3",
+  "styleRef": "Noir hujan · tinta biru minyak dan cahaya ambar",
+  "width": 1080,
+  "height": 1200,
+  "prompt": "Noir hujan · tinta biru minyak dan cahaya ambar\nStasiun Kota · peron 3 · Malam, hujan\naction / wide / low / right\nLengan menyapu diagonal dari kiri bawah menuju celah pintu di kanan.\nFokus relatif (x,y,w,h) {\"x\":0.66,\"y\":0.34,\"w\":0.2,\"h\":0.15}\nLila-v1 · bob hitam, jas hujan kuning — Menjangkau pintu — Panik\nLila melompat meraih pintu yang menutup.\nPertahankan kostum, properti, cuaca dan orientasi shot sebelumnya.\nRasio 1080:1200, penuh sampai tepi\nSisakan ruang kosong di {\"x\":0.1,\"y\":0.72,\"w\":0.32,\"h\":0.14}\nTanpa tulisan, balon, subtitle, atau logo. Hindari teks tertanam, watermark, objek ganda.",
+  "negative": [
+    "teks tertanam",
+    "watermark",
+    "objek ganda"
+  ]
+}

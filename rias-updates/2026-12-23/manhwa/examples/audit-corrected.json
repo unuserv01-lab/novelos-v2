@@ -1,0 +1,46 @@
+{
+  "ruleset": "vertical-id/1.0",
+  "episodeId": "peron-01",
+  "version": 4,
+  "score": 100,
+  "decision": "pass",
+  "categories": [
+    {
+      "key": "readability",
+      "weight": 25,
+      "score": 100
+    },
+    {
+      "key": "composition",
+      "weight": 25,
+      "score": 100
+    },
+    {
+      "key": "continuity",
+      "weight": 20,
+      "score": 100
+    },
+    {
+      "key": "rhythm",
+      "weight": 15,
+      "score": 100
+    },
+    {
+      "key": "fidelity",
+      "weight": 15,
+      "score": 100
+    }
+  ],
+  "findings": [],
+  "pending": [],
+  "uncovered": [],
+  "unapproved": [
+    "P001",
+    "P002",
+    "P003",
+    "P004",
+    "P005",
+    "P006"
+  ],
+  "ready": false
+}

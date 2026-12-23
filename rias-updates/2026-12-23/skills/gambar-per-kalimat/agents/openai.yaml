@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gambar per Kalimat"
+  short_description: "Pasangkan narasi dengan gambar terbuka dan uji hasilnya"
+  default_prompt: "Gunakan $gambar-per-kalimat untuk memilih visual berlisensi terbuka per kalimat, membuktikan onset nama, dan menyiapkan audit buta."

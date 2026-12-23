@@ -1,0 +1,43 @@
+{
+  "id": "peron-01",
+  "title": "Peron Terakhir",
+  "styleRef": "Noir hujan · tinta biru minyak dan cahaya ambar",
+  "scene": {
+    "id": "SC01",
+    "locationRef": "Stasiun Kota · peron 3",
+    "time": "Malam, hujan",
+    "excerpt": "Hujan belum reda ketika Lila kembali ke peron yang ditutup sepuluh tahun lalu. Dari rel gelap terdengar peluit. Kunci kuningan di tangannya bergetar. Ia melompat meraih pintu kereta yang mulai menutup. Di balik kaca, pantulan matanya membeku. Adiknya menempelkan telapak tangan ke jendela. Anak itu tak bertambah usia sehari pun.",
+    "beats": [
+      {
+        "id": "B01",
+        "role": "establishing",
+        "text": "Lila kembali ke peron lama di tengah hujan."
+      },
+      {
+        "id": "B02",
+        "role": "dialogue",
+        "text": "Lila menoleh ke arah bunyi peluit."
+      },
+      {
+        "id": "B03",
+        "role": "detail",
+        "text": "Kunci kuningan bergetar di telapak Lila."
+      },
+      {
+        "id": "B04",
+        "role": "action",
+        "text": "Lila melompat meraih pintu yang menutup."
+      },
+      {
+        "id": "B05",
+        "role": "silence",
+        "text": "Mata Lila membeku. Tahan satu ketukan."
+      },
+      {
+        "id": "B06",
+        "role": "cliffhanger",
+        "text": "Adiknya menatap dari balik kaca. Ia tetap anak-anak."
+      }
+    ]
+  }
+}

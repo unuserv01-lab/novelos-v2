@@ -1,0 +1,35 @@
+{
+  "bobot": {
+    "Diksi dan identitas bahasa": 1,
+    "Ritme dan variasi kalimat": 1,
+    "Dialog dan perbedaan suara": 1,
+    "Struktur dan formula bab": 1,
+    "Motivasi dan perkembangan karakter": 1,
+    "Premis dan worldbuilding": 1,
+    "Penjelasan berlebihan": 1,
+    "Variasi penutup dan cliffhanger": 1
+  },
+  "ambang": {
+    "jendela_akhir": 80,
+    "panjang_frasa": 4,
+    "ulang_frasa": 3,
+    "ulang_bab": 2,
+    "tema_min": 5,
+    "tema_per_1000": 4,
+    "dialog_min": 3,
+    "kemiripan_suara": 0.76,
+    "nama_min": 3,
+    "panjang_blok_aturan": 80,
+    "jarak_penjelasan": 2,
+    "kata_penstabil": 250,
+    "batas_contoh": 4,
+    "batas_kelompok": 8
+  },
+  "tema": ["catat", "komunitas", "retak", "segel", "kontrak", "level", "upah", "sistem", "audit"],
+  "nama_tambahan": [],
+  "abaikan_nama": [],
+  "abaikan_kata": [],
+  "klise_tambahan": [],
+  "istilah_genre_tambahan": [],
+  "detail_dunia_tambahan": []
+}

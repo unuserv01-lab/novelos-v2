@@ -1,0 +1,89 @@
+{
+  "ruleset": "vertical-id/1.0",
+  "episodeId": "level-bab01-pilot24",
+  "version": 1,
+  "score": 100,
+  "decision": "revise",
+  "categories": [
+    {
+      "key": "readability",
+      "weight": 25,
+      "score": 100
+    },
+    {
+      "key": "composition",
+      "weight": 25,
+      "score": 100
+    },
+    {
+      "key": "continuity",
+      "weight": 20,
+      "score": 100
+    },
+    {
+      "key": "rhythm",
+      "weight": 15,
+      "score": 100
+    },
+    {
+      "key": "fidelity",
+      "weight": 15,
+      "score": 100
+    }
+  ],
+  "findings": [],
+  "pending": [
+    "P001",
+    "P002",
+    "P003",
+    "P004",
+    "P005",
+    "P006",
+    "P007",
+    "P008",
+    "P009",
+    "P010",
+    "P011",
+    "P012",
+    "P013",
+    "P014",
+    "P015",
+    "P016",
+    "P017",
+    "P018",
+    "P019",
+    "P020",
+    "P021",
+    "P022",
+    "P023",
+    "P024"
+  ],
+  "uncovered": [],
+  "unapproved": [
+    "P001",
+    "P002",
+    "P003",
+    "P004",
+    "P005",
+    "P006",
+    "P007",
+    "P008",
+    "P009",
+    "P010",
+    "P011",
+    "P012",
+    "P013",
+    "P014",
+    "P015",
+    "P016",
+    "P017",
+    "P018",
+    "P019",
+    "P020",
+    "P021",
+    "P022",
+    "P023",
+    "P024"
+  ],
+  "ready": false
+}

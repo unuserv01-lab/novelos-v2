@@ -1,0 +1,32 @@
+{
+  "duration": 4,
+  "script": "Hello world.",
+  "srt": "a.srt",
+  "sentences": [
+    {
+      "start": 0,
+      "end": 4,
+      "text": "Hello world."
+    }
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "end": 4,
+      "asset": "a"
+    }
+  ],
+  "assets": [
+    {
+      "id": "a",
+      "file": "a.png",
+      "license": "PD",
+      "source": "fixture",
+      "license_url": "fixture",
+      "creator": "fixture",
+      "credit": "fixture",
+      "verified_by": "fixture",
+      "verified_at": "fixture"
+    }
+  ]
+}

@@ -1,0 +1,641 @@
+{
+  "schemaVersion": 1,
+  "id": "peron-01",
+  "version": 4,
+  "title": "Peron Terakhir",
+  "styleRef": "Noir hujan · tinta biru minyak dan cahaya ambar",
+  "reading": "ltr",
+  "scenes": [
+    {
+      "id": "SC01",
+      "excerpt": "Hujan belum reda ketika Lila kembali ke peron yang ditutup sepuluh tahun lalu. Dari rel gelap terdengar peluit. Kunci kuningan di tangannya bergetar. Ia melompat meraih pintu kereta yang mulai menutup. Di balik kaca, pantulan matanya membeku. Adiknya menempelkan telapak tangan ke jendela. Anak itu tak bertambah usia sehari pun.",
+      "locationRef": "Stasiun Kota · peron 3",
+      "time": "Malam, hujan",
+      "beats": [
+        {
+          "id": "B01",
+          "text": "Lila kembali ke peron lama di tengah hujan.",
+          "role": "establishing"
+        },
+        {
+          "id": "B02",
+          "text": "Lila menoleh ke arah bunyi peluit.",
+          "role": "dialogue"
+        },
+        {
+          "id": "B03",
+          "text": "Kunci kuningan bergetar di telapak Lila.",
+          "role": "detail"
+        },
+        {
+          "id": "B04",
+          "text": "Lila melompat meraih pintu yang menutup.",
+          "role": "action"
+        },
+        {
+          "id": "B05",
+          "text": "Mata Lila membeku. Tahan satu ketukan.",
+          "role": "silence"
+        },
+        {
+          "id": "B06",
+          "text": "Adiknya menatap dari balik kaca. Ia tetap anak-anak.",
+          "role": "cliffhanger"
+        }
+      ]
+    }
+  ],
+  "panels": [
+    {
+      "id": "P001",
+      "version": 1,
+      "prevId": null,
+      "sceneId": "SC01",
+      "beatIds": [
+        "B01"
+      ],
+      "title": "Peron yang sunyi",
+      "role": "establishing",
+      "shot": "wide",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Lila di kiri bawah. Jam peron di kanan atas. Rel mengarah ke titik hilang di kanan.",
+        "focus": {
+          "x": 0.07,
+          "y": 0.56,
+          "w": 0.22,
+          "h": 0.41
+        }
+      },
+      "characters": [
+        {
+          "ref": "Lila-v1 · bob hitam, jas hujan kuning",
+          "pose": "Membelakangi kamera",
+          "expression": "Waspada"
+        }
+      ],
+      "background": "Peron art deco, jam gantung, rel basah",
+      "action": "Lila kembali ke peron lama di tengah hujan.",
+      "axis": "right",
+      "continuity": "Tetapkan arah kedatangan kereta dari kanan dan posisi Lila di kiri.",
+      "transition": "cut",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1080,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 96,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda"
+      ],
+      "bubbles": [
+        {
+          "id": "T01",
+          "kind": "narration",
+          "text": "Sepuluh tahun lalu, peron ini ditutup.",
+          "box": {
+            "x": 0.09,
+            "y": 0.1,
+            "w": 0.49,
+            "h": 0.19
+          },
+          "fontPx": 40,
+          "fg": "#151718",
+          "bg": "#ffffff"
+        }
+      ],
+      "frame": {
+        "asset": "peron-0",
+        "observed": {
+          "source": "human",
+          "shot": "wide",
+          "angle": "eye-level",
+          "focus": {
+            "x": 0.07,
+            "y": 0.56,
+            "w": 0.22,
+            "h": 0.41
+          },
+          "zones": [],
+          "characterRefs": [
+            "Lila-v1 · bob hitam, jas hujan kuning"
+          ],
+          "locationRef": "Stasiun Kota · peron 3",
+          "time": "Malam, hujan",
+          "styleRef": "Noir hujan · tinta biru minyak dan cahaya ambar",
+          "axis": "right"
+        }
+      },
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P002",
+      "version": 2,
+      "prevId": "P001",
+      "sceneId": "SC01",
+      "beatIds": [
+        "B02"
+      ],
+      "title": "Suara peluit",
+      "role": "dialogue",
+      "shot": "medium",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Profil tiga perempat di kanan. Sisakan sisi kiri untuk suara Lila.",
+        "focus": {
+          "x": 0.54,
+          "y": 0.05,
+          "w": 0.34,
+          "h": 0.42
+        }
+      },
+      "characters": [
+        {
+          "ref": "Lila-v1 · bob hitam, jas hujan kuning",
+          "pose": "Menoleh ke kanan",
+          "expression": "Curiga"
+        }
+      ],
+      "background": "Stasiun Kota · peron 3 · Malam, hujan",
+      "action": "Lila menoleh ke arah bunyi peluit.",
+      "axis": "right",
+      "continuity": "Pertahankan kostum, properti, cuaca dan orientasi shot sebelumnya.",
+      "transition": "cut",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1080,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 96,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda"
+      ],
+      "bubbles": [
+        {
+          "id": "T01",
+          "kind": "dialogue",
+          "text": "Kereta…?",
+          "speaker": "Lila",
+          "box": {
+            "x": 0.09,
+            "y": 0.56,
+            "w": 0.34,
+            "h": 0.15
+          },
+          "fontPx": 36,
+          "fg": "#151718",
+          "bg": "#ffffff"
+        }
+      ],
+      "frame": {
+        "asset": "peron-1",
+        "observed": {
+          "source": "human",
+          "shot": "medium",
+          "angle": "eye-level",
+          "focus": {
+            "x": 0.54,
+            "y": 0.05,
+            "w": 0.34,
+            "h": 0.42
+          },
+          "zones": [
+            {
+              "kind": "face",
+              "box": {
+                "x": 0.54,
+                "y": 0.05,
+                "w": 0.34,
+                "h": 0.42
+              }
+            }
+          ],
+          "characterRefs": [
+            "Lila-v1 · bob hitam, jas hujan kuning"
+          ],
+          "locationRef": "Stasiun Kota · peron 3",
+          "time": "Malam, hujan",
+          "styleRef": "Noir hujan · tinta biru minyak dan cahaya ambar",
+          "axis": "right"
+        }
+      },
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P003",
+      "version": 1,
+      "prevId": "P002",
+      "sceneId": "SC01",
+      "beatIds": [
+        "B03"
+      ],
+      "title": "Kunci kuningan",
+      "role": "detail",
+      "shot": "insert",
+      "angle": "high",
+      "composition": {
+        "description": "Kunci di telapak tangan, tali merah jatuh dari atas.",
+        "focus": {
+          "x": 0.43,
+          "y": 0.15,
+          "w": 0.27,
+          "h": 0.61
+        }
+      },
+      "characters": [
+        {
+          "ref": "Lila-v1 · bob hitam, jas hujan kuning",
+          "pose": "Telapak terbuka",
+          "expression": "Wajah di luar bingkai"
+        }
+      ],
+      "background": "Stasiun Kota · peron 3 · Malam, hujan",
+      "action": "Kunci kuningan bergetar di telapak Lila.",
+      "axis": "neutral",
+      "continuity": "Pertahankan tali merah dan lengan jas kuning.",
+      "transition": "match",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1080,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 64,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda"
+      ],
+      "bubbles": [],
+      "frame": {
+        "asset": "peron-2",
+        "observed": {
+          "source": "human",
+          "shot": "insert",
+          "angle": "high",
+          "focus": {
+            "x": 0.43,
+            "y": 0.15,
+            "w": 0.27,
+            "h": 0.61
+          },
+          "zones": [
+            {
+              "kind": "action",
+              "box": {
+                "x": 0.43,
+                "y": 0.15,
+                "w": 0.27,
+                "h": 0.61
+              }
+            }
+          ],
+          "characterRefs": [
+            "Lila-v1 · bob hitam, jas hujan kuning"
+          ],
+          "locationRef": "Stasiun Kota · peron 3",
+          "time": "Malam, hujan",
+          "styleRef": "Noir hujan · tinta biru minyak dan cahaya ambar",
+          "axis": "neutral"
+        }
+      },
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P004",
+      "version": 2,
+      "prevId": "P003",
+      "sceneId": "SC01",
+      "beatIds": [
+        "B04"
+      ],
+      "title": "Pintu menutup",
+      "role": "action",
+      "shot": "wide",
+      "angle": "low",
+      "composition": {
+        "description": "Lengan menyapu diagonal dari kiri bawah menuju celah pintu di kanan.",
+        "focus": {
+          "x": 0.66,
+          "y": 0.34,
+          "w": 0.2,
+          "h": 0.15
+        }
+      },
+      "characters": [
+        {
+          "ref": "Lila-v1 · bob hitam, jas hujan kuning",
+          "pose": "Menjangkau pintu",
+          "expression": "Panik"
+        }
+      ],
+      "background": "Stasiun Kota · peron 3 · Malam, hujan",
+      "action": "Lila melompat meraih pintu yang menutup.",
+      "axis": "right",
+      "continuity": "Pertahankan kostum, properti, cuaca dan orientasi shot sebelumnya.",
+      "transition": "cut",
+      "pace": "fast",
+      "size": {
+        "width": 1080,
+        "height": 1200,
+        "fullBleed": true
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 40,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda"
+      ],
+      "bubbles": [
+        {
+          "id": "T01",
+          "kind": "sfx",
+          "text": "BRAK!",
+          "box": {
+            "x": 0.1,
+            "y": 0.72,
+            "w": 0.32,
+            "h": 0.14
+          },
+          "fontPx": 52,
+          "fg": "#fffaf1",
+          "bg": "#992b18"
+        }
+      ],
+      "frame": {
+        "asset": "peron-3",
+        "observed": {
+          "source": "human",
+          "shot": "wide",
+          "angle": "low",
+          "focus": {
+            "x": 0.66,
+            "y": 0.34,
+            "w": 0.2,
+            "h": 0.15
+          },
+          "zones": [
+            {
+              "kind": "face",
+              "box": {
+                "x": 0.28,
+                "y": 0.21,
+                "w": 0.2,
+                "h": 0.19
+              }
+            },
+            {
+              "kind": "action",
+              "box": {
+                "x": 0.66,
+                "y": 0.34,
+                "w": 0.2,
+                "h": 0.15
+              }
+            }
+          ],
+          "characterRefs": [
+            "Lila-v1 · bob hitam, jas hujan kuning"
+          ],
+          "locationRef": "Stasiun Kota · peron 3",
+          "time": "Malam, hujan",
+          "styleRef": "Noir hujan · tinta biru minyak dan cahaya ambar",
+          "axis": "right"
+        }
+      },
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P005",
+      "version": 2,
+      "prevId": "P004",
+      "sceneId": "SC01",
+      "beatIds": [
+        "B05"
+      ],
+      "title": "Tatapan beku",
+      "role": "silence",
+      "shot": "extreme-close-up",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Mata memenuhi bingkai. Pantulan jendela membelah iris.",
+        "focus": {
+          "x": 0.02,
+          "y": 0.22,
+          "w": 0.96,
+          "h": 0.41
+        }
+      },
+      "characters": [
+        {
+          "ref": "Lila-v1 · bob hitam, jas hujan kuning",
+          "pose": "Terpaku",
+          "expression": "Terkejut"
+        }
+      ],
+      "background": "Stasiun Kota · peron 3 · Malam, hujan",
+      "action": "Mata Lila membeku. Tahan satu ketukan.",
+      "axis": "neutral",
+      "continuity": "Pertahankan kostum, properti, cuaca dan orientasi shot sebelumnya.",
+      "transition": "match",
+      "pace": "hold",
+      "size": {
+        "width": 1080,
+        "height": 600,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 160,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda"
+      ],
+      "bubbles": [],
+      "frame": {
+        "asset": "peron-4",
+        "observed": {
+          "source": "human",
+          "shot": "extreme-close-up",
+          "angle": "eye-level",
+          "focus": {
+            "x": 0.02,
+            "y": 0.22,
+            "w": 0.96,
+            "h": 0.41
+          },
+          "zones": [
+            {
+              "kind": "face",
+              "box": {
+                "x": 0.02,
+                "y": 0.22,
+                "w": 0.96,
+                "h": 0.41
+              }
+            }
+          ],
+          "characterRefs": [
+            "Lila-v1 · bob hitam, jas hujan kuning"
+          ],
+          "locationRef": "Stasiun Kota · peron 3",
+          "time": "Malam, hujan",
+          "styleRef": "Noir hujan · tinta biru minyak dan cahaya ambar",
+          "axis": "neutral"
+        }
+      },
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P006",
+      "version": 1,
+      "prevId": "P005",
+      "sceneId": "SC01",
+      "beatIds": [
+        "B06"
+      ],
+      "title": "Di balik kaca",
+      "role": "cliffhanger",
+      "shot": "medium",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Anak di tengah jendela. Tangan menempel pada kaca di kiri wajah.",
+        "focus": {
+          "x": 0.51,
+          "y": 0.17,
+          "w": 0.33,
+          "h": 0.34
+        }
+      },
+      "characters": [
+        {
+          "ref": "Bima-v1 · syal merah",
+          "pose": "Menempelkan tangan di kaca",
+          "expression": "Sendu"
+        }
+      ],
+      "background": "Stasiun Kota · peron 3 · Malam, hujan",
+      "action": "Adiknya menatap dari balik kaca. Ia tetap anak-anak.",
+      "axis": "neutral",
+      "continuity": "Syal merah Bima tetap terlihat melalui kaca berembun.",
+      "transition": "cut",
+      "pace": "hold",
+      "size": {
+        "width": 1080,
+        "height": 1440,
+        "fullBleed": true
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 0,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda"
+      ],
+      "bubbles": [
+        {
+          "id": "T01",
+          "kind": "narration",
+          "text": "Bima masih berusia tujuh tahun.",
+          "box": {
+            "x": 0.12,
+            "y": 0.76,
+            "w": 0.75,
+            "h": 0.14
+          },
+          "fontPx": 42,
+          "fg": "#151718",
+          "bg": "#ffffff"
+        }
+      ],
+      "frame": {
+        "asset": "peron-5",
+        "observed": {
+          "source": "human",
+          "shot": "medium",
+          "angle": "eye-level",
+          "focus": {
+            "x": 0.51,
+            "y": 0.17,
+            "w": 0.33,
+            "h": 0.34
+          },
+          "zones": [
+            {
+              "kind": "face",
+              "box": {
+                "x": 0.51,
+                "y": 0.17,
+                "w": 0.33,
+                "h": 0.34
+              }
+            },
+            {
+              "kind": "action",
+              "box": {
+                "x": 0.24,
+                "y": 0.42,
+                "w": 0.25,
+                "h": 0.31
+              }
+            }
+          ],
+          "characterRefs": [
+            "Bima-v1 · syal merah"
+          ],
+          "locationRef": "Stasiun Kota · peron 3",
+          "time": "Malam, hujan",
+          "styleRef": "Noir hujan · tinta biru minyak dan cahaya ambar",
+          "axis": "neutral"
+        }
+      },
+      "status": "draft",
+      "comments": []
+    }
+  ]
+}

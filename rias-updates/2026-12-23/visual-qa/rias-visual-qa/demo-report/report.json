@@ -1,0 +1,26 @@
+{
+  "status": "PENDING",
+  "issues": [
+    {
+      "level": "PENDING",
+      "code": "HUMAN_SEMANTIC",
+      "where": "0"
+    }
+  ],
+  "cards": [
+    {
+      "index": 0,
+      "sentence": {
+        "start": 0,
+        "end": 4,
+        "text": "Hello world."
+      },
+      "coverage": 1.0,
+      "key": "bd19297b82c31825f2d05b18f3bb543b6abcc139ca8f4f2e1c1bb09999c0d838",
+      "images": [
+        "asset-1.jpg"
+      ],
+      "review": {}
+    }
+  ]
+}

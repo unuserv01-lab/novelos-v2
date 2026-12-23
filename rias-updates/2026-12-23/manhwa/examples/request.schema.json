@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,63}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1000
+    },
+    "styleRef": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1000
+    },
+    "scene": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,63}$"
+        },
+        "excerpt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40000
+        },
+        "locationRef": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        },
+        "time": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        },
+        "beats": {
+          "minItems": 1,
+          "maxItems": 120,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,63}$"
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1000
+              },
+              "role": {
+                "type": "string",
+                "enum": [
+                  "establishing",
+                  "dialogue",
+                  "detail",
+                  "action",
+                  "emotion",
+                  "silence",
+                  "cliffhanger"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "text"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "id",
+        "excerpt",
+        "locationRef",
+        "time",
+        "beats"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "styleRef",
+    "scene"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,1698 @@
+{
+  "schemaVersion": 1,
+  "id": "level-bab01-pilot24",
+  "version": 1,
+  "title": "Level Terakhir Milik Musuhku Bab 1 — Pilot 24 Panel",
+  "styleRef": "Manhwa Korea Model A, warna, garis bersih",
+  "reading": "ltr",
+  "scenes": [
+    {
+      "id": "SC01",
+      "excerpt": "Raka porter tua memikul karung 92 kilo di lorong batu Darian menepuk karung dua kali di belakang Raka Lutut Raka bergetar, tali karung menekan bahu Rombongan kapten berhenti, Raka jalan sendiri",
+      "locationRef": "Lorong batu Gerbang Terakhir",
+      "time": "Siang suram",
+      "beats": [
+        {
+          "id": "B01",
+          "text": "Raka porter tua memikul karung 92 kilo di lorong batu",
+          "role": "establishing"
+        },
+        {
+          "id": "B02",
+          "text": "Darian menepuk karung dua kali di belakang Raka",
+          "role": "dialogue"
+        },
+        {
+          "id": "B03",
+          "text": "Lutut Raka bergetar, tali karung menekan bahu",
+          "role": "detail"
+        },
+        {
+          "id": "B04",
+          "text": "Rombongan kapten berhenti, Raka jalan sendiri",
+          "role": "action"
+        }
+      ]
+    },
+    {
+      "id": "SC02",
+      "excerpt": "Pisau masuk di bawah rusuk kiri Raka, tanpa teriakan Darian menarik tali karung, Raka terhuyung Angka biru Level 100 retak di atas kepala Raka Raka berlutut, darah di mulut",
+      "locationRef": "Mulut lorong batu",
+      "time": "Siang suram",
+      "beats": [
+        {
+          "id": "B05",
+          "text": "Pisau masuk di bawah rusuk kiri Raka, tanpa teriakan",
+          "role": "action"
+        },
+        {
+          "id": "B06",
+          "text": "Darian menarik tali karung, Raka terhuyung",
+          "role": "dialogue"
+        },
+        {
+          "id": "B07",
+          "text": "Angka biru Level 100 retak di atas kepala Raka",
+          "role": "detail"
+        },
+        {
+          "id": "B08",
+          "text": "Raka berlutut, darah di mulut",
+          "role": "dialogue"
+        }
+      ]
+    },
+    {
+      "id": "SC03",
+      "excerpt": "Darian berjongkok, sarung tangan bersih Darian mengangkat karung satu tangan, ringan Mata Raka menutup, gelap seperti pintu gudang Hitam penuh, satu garis cahaya biru retak",
+      "locationRef": "Lorong batu",
+      "time": "Siang suram",
+      "beats": [
+        {
+          "id": "B09",
+          "text": "Darian berjongkok, sarung tangan bersih",
+          "role": "dialogue"
+        },
+        {
+          "id": "B10",
+          "text": "Darian mengangkat karung satu tangan, ringan",
+          "role": "action"
+        },
+        {
+          "id": "B11",
+          "text": "Mata Raka menutup, gelap seperti pintu gudang",
+          "role": "silence"
+        },
+        {
+          "id": "B12",
+          "text": "Hitam penuh, satu garis cahaya biru retak",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": "SC04",
+      "excerpt": "Raka bangun di ranjang, bau minyak rambut, perempuan tua menangis Tangan kurus mencari tali bahu yang tidak ada Cermin: pemuda kurus bermata bengkak menatap Raka Bekas tali gantung di leher pemuda cermin",
+      "locationRef": "Kamar Raka Veyr",
+      "time": "Pagi",
+      "beats": [
+        {
+          "id": "B13",
+          "text": "Raka bangun di ranjang, bau minyak rambut, perempuan tua menangis",
+          "role": "establishing"
+        },
+        {
+          "id": "B14",
+          "text": "Tangan kurus mencari tali bahu yang tidak ada",
+          "role": "detail"
+        },
+        {
+          "id": "B15",
+          "text": "Cermin: pemuda kurus bermata bengkak menatap Raka",
+          "role": "dialogue"
+        },
+        {
+          "id": "B16",
+          "text": "Bekas tali gantung di leher pemuda cermin",
+          "role": "dialogue"
+        }
+      ]
+    },
+    {
+      "id": "SC05",
+      "excerpt": "Ingatan tubuh asing: meja judi, surat utang, papan nama miring Angka biru berkedip lemah di sudut pandang Raka menyentuh wajah asing itu, cermin meniru Aturan beban tiga syarat muncul, Raka menatap",
+      "locationRef": "Kamar Raka Veyr",
+      "time": "Pagi",
+      "beats": [
+        {
+          "id": "B17",
+          "text": "Ingatan tubuh asing: meja judi, surat utang, papan nama miring",
+          "role": "detail"
+        },
+        {
+          "id": "B18",
+          "text": "Angka biru berkedip lemah di sudut pandang",
+          "role": "detail"
+        },
+        {
+          "id": "B19",
+          "text": "Raka menyentuh wajah asing itu, cermin meniru",
+          "role": "detail"
+        },
+        {
+          "id": "B20",
+          "text": "Aturan beban tiga syarat muncul, Raka menatap",
+          "role": "cliffhanger"
+        }
+      ]
+    },
+    {
+      "id": "SC06",
+      "excerpt": "Gudang Veyr, papan nama miring, porter bekerja Raka Veyr kurus mengangkat karung pertama Label penerima pada karung terbaca jelas Angka level berkedip naik, porter lain menoleh",
+      "locationRef": "Gudang Veyr pelabuhan",
+      "time": "Siang",
+      "beats": [
+        {
+          "id": "B21",
+          "text": "Gudang Veyr, papan nama miring, porter bekerja",
+          "role": "establishing"
+        },
+        {
+          "id": "B22",
+          "text": "Raka Veyr kurus mengangkat karung pertama",
+          "role": "action"
+        },
+        {
+          "id": "B23",
+          "text": "Label penerima pada karung terbaca jelas",
+          "role": "detail"
+        },
+        {
+          "id": "B24",
+          "text": "Angka level berkedip naik, porter lain menoleh",
+          "role": "cliffhanger"
+        }
+      ]
+    }
+  ],
+  "panels": [
+    {
+      "id": "P001",
+      "version": 1,
+      "prevId": null,
+      "sceneId": "SC01",
+      "beatIds": [
+        "B01"
+      ],
+      "title": "Raka porter tua memikul karung 92 kilo di lorong",
+      "role": "establishing",
+      "shot": "wide",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Raka porter tua memikul karung 92 kilo di lorong batu. Fokus utama kiri-tengah, ruang kosong kanan atas untuk balon.",
+        "focus": {
+          "x": 0.12,
+          "y": 0.35,
+          "w": 0.45,
+          "h": 0.55
+        }
+      },
+      "characters": [
+        {
+          "ref": "Raka-porter-v1 · tua kekar / Raka-Veyr-v1 · kurus rambut hitam",
+          "pose": "Raka porter tua memikul karung 92 kilo di lorong batu",
+          "expression": "Menahan beban"
+        }
+      ],
+      "background": "Lorong batu Gerbang Terakhir",
+      "action": "Raka porter tua memikul karung 92 kilo di lorong batu",
+      "axis": "right",
+      "continuity": "Raka porter dan Raka Veyr beda tubuh; arah gerak kiri ke kanan.",
+      "transition": "cut",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1350,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 120,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda",
+        "balon dialog",
+        "huruf acak"
+      ],
+      "bubbles": [
+        {
+          "id": "T01",
+          "kind": "dialogue",
+          "text": "Beban terakhir itu beratnya sembilan puluh dua kilo.",
+          "box": {
+            "x": 0.08,
+            "y": 0.07,
+            "w": 0.55,
+            "h": 0.18
+          },
+          "fontPx": 38,
+          "fg": "#151718",
+          "bg": "#ffffff"
+        }
+      ],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P002",
+      "version": 1,
+      "prevId": "P001",
+      "sceneId": "SC01",
+      "beatIds": [
+        "B02"
+      ],
+      "title": "Darian menepuk karung dua kali di belakang Raka",
+      "role": "dialogue",
+      "shot": "medium",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Darian menepuk karung dua kali di belakang Raka. Fokus utama kiri-tengah, ruang kosong kanan atas untuk balon.",
+        "focus": {
+          "x": 0.12,
+          "y": 0.35,
+          "w": 0.45,
+          "h": 0.55
+        }
+      },
+      "characters": [
+        {
+          "ref": "Raka-porter-v1 · tua kekar / Raka-Veyr-v1 · kurus rambut hitam",
+          "pose": "Darian menepuk karung dua kali di belakang Raka",
+          "expression": "Menahan beban"
+        }
+      ],
+      "background": "Lorong batu Gerbang Terakhir",
+      "action": "Darian menepuk karung dua kali di belakang Raka",
+      "axis": "right",
+      "continuity": "Raka porter dan Raka Veyr beda tubuh; arah gerak kiri ke kanan.",
+      "transition": "cut",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1350,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 120,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda",
+        "balon dialog",
+        "huruf acak"
+      ],
+      "bubbles": [
+        {
+          "id": "T01",
+          "kind": "dialogue",
+          "text": "Jalan pelan saja, Raka. Gerbang Terakhir tidak lari.",
+          "box": {
+            "x": 0.08,
+            "y": 0.07,
+            "w": 0.55,
+            "h": 0.18
+          },
+          "fontPx": 38,
+          "fg": "#151718",
+          "bg": "#ffffff"
+        }
+      ],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P003",
+      "version": 1,
+      "prevId": "P002",
+      "sceneId": "SC01",
+      "beatIds": [
+        "B03"
+      ],
+      "title": "Lutut Raka bergetar, tali karung menekan bahu",
+      "role": "detail",
+      "shot": "close-up",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Lutut Raka bergetar, tali karung menekan bahu. Fokus utama kiri-tengah, ruang kosong kanan atas untuk balon.",
+        "focus": {
+          "x": 0.12,
+          "y": 0.35,
+          "w": 0.45,
+          "h": 0.55
+        }
+      },
+      "characters": [
+        {
+          "ref": "Raka-porter-v1 · tua kekar / Raka-Veyr-v1 · kurus rambut hitam",
+          "pose": "Lutut Raka bergetar, tali karung menekan bahu",
+          "expression": "Menahan beban"
+        }
+      ],
+      "background": "Lorong batu Gerbang Terakhir",
+      "action": "Lutut Raka bergetar, tali karung menekan bahu",
+      "axis": "right",
+      "continuity": "Raka porter dan Raka Veyr beda tubuh; arah gerak kiri ke kanan.",
+      "transition": "cut",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1350,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 120,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda",
+        "balon dialog",
+        "huruf acak"
+      ],
+      "bubbles": [],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P004",
+      "version": 1,
+      "prevId": "P003",
+      "sceneId": "SC01",
+      "beatIds": [
+        "B04"
+      ],
+      "title": "Rombongan kapten berhenti, Raka jalan sendiri",
+      "role": "action",
+      "shot": "medium",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Rombongan kapten berhenti, Raka jalan sendiri. Fokus utama kiri-tengah, ruang kosong kanan atas untuk balon.",
+        "focus": {
+          "x": 0.12,
+          "y": 0.35,
+          "w": 0.45,
+          "h": 0.55
+        }
+      },
+      "characters": [
+        {
+          "ref": "Raka-porter-v1 · tua kekar / Raka-Veyr-v1 · kurus rambut hitam",
+          "pose": "Rombongan kapten berhenti, Raka jalan sendiri",
+          "expression": "Menahan beban"
+        }
+      ],
+      "background": "Lorong batu Gerbang Terakhir",
+      "action": "Rombongan kapten berhenti, Raka jalan sendiri",
+      "axis": "right",
+      "continuity": "Raka porter dan Raka Veyr beda tubuh; arah gerak kiri ke kanan.",
+      "transition": "cut",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1350,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 120,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda",
+        "balon dialog",
+        "huruf acak"
+      ],
+      "bubbles": [],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P005",
+      "version": 1,
+      "prevId": "P004",
+      "sceneId": "SC02",
+      "beatIds": [
+        "B05"
+      ],
+      "title": "Pisau masuk di bawah rusuk kiri Raka, tanpa teri",
+      "role": "establishing",
+      "shot": "wide",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Pisau masuk di bawah rusuk kiri Raka, tanpa teriakan. Fokus utama kiri-tengah, ruang kosong kanan atas untuk balon.",
+        "focus": {
+          "x": 0.12,
+          "y": 0.35,
+          "w": 0.45,
+          "h": 0.55
+        }
+      },
+      "characters": [
+        {
+          "ref": "Raka-porter-v1 · tua kekar / Raka-Veyr-v1 · kurus rambut hitam",
+          "pose": "Pisau masuk di bawah rusuk kiri Raka, tanpa teriakan",
+          "expression": "Menahan beban"
+        }
+      ],
+      "background": "Mulut lorong batu",
+      "action": "Pisau masuk di bawah rusuk kiri Raka, tanpa teriakan",
+      "axis": "right",
+      "continuity": "Raka porter dan Raka Veyr beda tubuh; arah gerak kiri ke kanan.",
+      "transition": "jump",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1350,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 120,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda",
+        "balon dialog",
+        "huruf acak"
+      ],
+      "bubbles": [],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P006",
+      "version": 1,
+      "prevId": "P005",
+      "sceneId": "SC02",
+      "beatIds": [
+        "B06"
+      ],
+      "title": "Darian menarik tali karung, Raka terhuyung",
+      "role": "dialogue",
+      "shot": "medium",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Darian menarik tali karung, Raka terhuyung. Fokus utama kiri-tengah, ruang kosong kanan atas untuk balon.",
+        "focus": {
+          "x": 0.12,
+          "y": 0.35,
+          "w": 0.45,
+          "h": 0.55
+        }
+      },
+      "characters": [
+        {
+          "ref": "Raka-porter-v1 · tua kekar / Raka-Veyr-v1 · kurus rambut hitam",
+          "pose": "Darian menarik tali karung, Raka terhuyung",
+          "expression": "Menahan beban"
+        }
+      ],
+      "background": "Mulut lorong batu",
+      "action": "Darian menarik tali karung, Raka terhuyung",
+      "axis": "right",
+      "continuity": "Raka porter dan Raka Veyr beda tubuh; arah gerak kiri ke kanan.",
+      "transition": "cut",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1350,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 120,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda",
+        "balon dialog",
+        "huruf acak"
+      ],
+      "bubbles": [
+        {
+          "id": "T01",
+          "kind": "dialogue",
+          "text": "Kau terlalu berat untuk dibawa pulang.",
+          "box": {
+            "x": 0.08,
+            "y": 0.07,
+            "w": 0.55,
+            "h": 0.18
+          },
+          "fontPx": 38,
+          "fg": "#151718",
+          "bg": "#ffffff"
+        }
+      ],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P007",
+      "version": 1,
+      "prevId": "P006",
+      "sceneId": "SC02",
+      "beatIds": [
+        "B07"
+      ],
+      "title": "Angka biru Level 100 retak di atas kepala Raka",
+      "role": "detail",
+      "shot": "close-up",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Angka biru Level 100 retak di atas kepala Raka. Fokus utama kiri-tengah, ruang kosong kanan atas untuk balon.",
+        "focus": {
+          "x": 0.12,
+          "y": 0.35,
+          "w": 0.45,
+          "h": 0.55
+        }
+      },
+      "characters": [
+        {
+          "ref": "Raka-porter-v1 · tua kekar / Raka-Veyr-v1 · kurus rambut hitam",
+          "pose": "Angka biru Level 100 retak di atas kepala Raka",
+          "expression": "Menahan beban"
+        }
+      ],
+      "background": "Mulut lorong batu",
+      "action": "Angka biru Level 100 retak di atas kepala Raka",
+      "axis": "right",
+      "continuity": "Raka porter dan Raka Veyr beda tubuh; arah gerak kiri ke kanan.",
+      "transition": "cut",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1350,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 120,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda",
+        "balon dialog",
+        "huruf acak"
+      ],
+      "bubbles": [
+        {
+          "id": "T01",
+          "kind": "narration",
+          "text": "[Level 100] [Status porter: dilepas]",
+          "box": {
+            "x": 0.08,
+            "y": 0.07,
+            "w": 0.55,
+            "h": 0.18
+          },
+          "fontPx": 38,
+          "fg": "#151718",
+          "bg": "#ffffff"
+        }
+      ],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P008",
+      "version": 1,
+      "prevId": "P007",
+      "sceneId": "SC02",
+      "beatIds": [
+        "B08"
+      ],
+      "title": "Raka berlutut, darah di mulut",
+      "role": "dialogue",
+      "shot": "close-up",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Raka berlutut, darah di mulut. Fokus utama kiri-tengah, ruang kosong kanan atas untuk balon.",
+        "focus": {
+          "x": 0.12,
+          "y": 0.35,
+          "w": 0.45,
+          "h": 0.55
+        }
+      },
+      "characters": [
+        {
+          "ref": "Raka-porter-v1 · tua kekar / Raka-Veyr-v1 · kurus rambut hitam",
+          "pose": "Raka berlutut, darah di mulut",
+          "expression": "Menahan beban"
+        }
+      ],
+      "background": "Mulut lorong batu",
+      "action": "Raka berlutut, darah di mulut",
+      "axis": "right",
+      "continuity": "Raka porter dan Raka Veyr beda tubuh; arah gerak kiri ke kanan.",
+      "transition": "cut",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1350,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 120,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda",
+        "balon dialog",
+        "huruf acak"
+      ],
+      "bubbles": [
+        {
+          "id": "T01",
+          "kind": "dialogue",
+          "text": "Dilepas. Bahasa kantor sekali.",
+          "box": {
+            "x": 0.08,
+            "y": 0.07,
+            "w": 0.55,
+            "h": 0.18
+          },
+          "fontPx": 38,
+          "fg": "#151718",
+          "bg": "#ffffff"
+        }
+      ],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P009",
+      "version": 1,
+      "prevId": "P008",
+      "sceneId": "SC03",
+      "beatIds": [
+        "B09"
+      ],
+      "title": "Darian berjongkok, sarung tangan bersih",
+      "role": "establishing",
+      "shot": "wide",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Darian berjongkok, sarung tangan bersih. Fokus utama kiri-tengah, ruang kosong kanan atas untuk balon.",
+        "focus": {
+          "x": 0.12,
+          "y": 0.35,
+          "w": 0.45,
+          "h": 0.55
+        }
+      },
+      "characters": [
+        {
+          "ref": "Raka-porter-v1 · tua kekar / Raka-Veyr-v1 · kurus rambut hitam",
+          "pose": "Darian berjongkok, sarung tangan bersih",
+          "expression": "Menahan beban"
+        }
+      ],
+      "background": "Lorong batu",
+      "action": "Darian berjongkok, sarung tangan bersih",
+      "axis": "right",
+      "continuity": "Raka porter dan Raka Veyr beda tubuh; arah gerak kiri ke kanan.",
+      "transition": "jump",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1350,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 120,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda",
+        "balon dialog",
+        "huruf acak"
+      ],
+      "bubbles": [
+        {
+          "id": "T01",
+          "kind": "dialogue",
+          "text": "Seratus level di punggung porter itu pemborosan.",
+          "box": {
+            "x": 0.08,
+            "y": 0.07,
+            "w": 0.55,
+            "h": 0.18
+          },
+          "fontPx": 38,
+          "fg": "#151718",
+          "bg": "#ffffff"
+        }
+      ],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P010",
+      "version": 1,
+      "prevId": "P009",
+      "sceneId": "SC03",
+      "beatIds": [
+        "B10"
+      ],
+      "title": "Darian mengangkat karung satu tangan, ringan",
+      "role": "action",
+      "shot": "wide",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Darian mengangkat karung satu tangan, ringan. Fokus utama kiri-tengah, ruang kosong kanan atas untuk balon.",
+        "focus": {
+          "x": 0.12,
+          "y": 0.35,
+          "w": 0.45,
+          "h": 0.55
+        }
+      },
+      "characters": [
+        {
+          "ref": "Raka-porter-v1 · tua kekar / Raka-Veyr-v1 · kurus rambut hitam",
+          "pose": "Darian mengangkat karung satu tangan, ringan",
+          "expression": "Menahan beban"
+        }
+      ],
+      "background": "Lorong batu",
+      "action": "Darian mengangkat karung satu tangan, ringan",
+      "axis": "right",
+      "continuity": "Raka porter dan Raka Veyr beda tubuh; arah gerak kiri ke kanan.",
+      "transition": "cut",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1350,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 120,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda",
+        "balon dialog",
+        "huruf acak"
+      ],
+      "bubbles": [],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P011",
+      "version": 1,
+      "prevId": "P010",
+      "sceneId": "SC03",
+      "beatIds": [
+        "B11"
+      ],
+      "title": "Mata Raka menutup, gelap seperti pintu gudang",
+      "role": "silence",
+      "shot": "close-up",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Mata Raka menutup, gelap seperti pintu gudang. Fokus utama kiri-tengah, ruang kosong kanan atas untuk balon.",
+        "focus": {
+          "x": 0.12,
+          "y": 0.35,
+          "w": 0.45,
+          "h": 0.55
+        }
+      },
+      "characters": [
+        {
+          "ref": "Raka-porter-v1 · tua kekar / Raka-Veyr-v1 · kurus rambut hitam",
+          "pose": "Mata Raka menutup, gelap seperti pintu gudang",
+          "expression": "Menahan beban"
+        }
+      ],
+      "background": "Lorong batu",
+      "action": "Mata Raka menutup, gelap seperti pintu gudang",
+      "axis": "right",
+      "continuity": "Raka porter dan Raka Veyr beda tubuh; arah gerak kiri ke kanan.",
+      "transition": "cut",
+      "pace": "hold",
+      "size": {
+        "width": 1080,
+        "height": 1350,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 260,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda",
+        "balon dialog",
+        "huruf acak"
+      ],
+      "bubbles": [],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P012",
+      "version": 1,
+      "prevId": "P011",
+      "sceneId": "SC03",
+      "beatIds": [
+        "B12"
+      ],
+      "title": "Hitam penuh, satu garis cahaya biru retak",
+      "role": "detail",
+      "shot": "wide",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Hitam penuh, satu garis cahaya biru retak. Fokus utama kiri-tengah, ruang kosong kanan atas untuk balon.",
+        "focus": {
+          "x": 0.12,
+          "y": 0.35,
+          "w": 0.45,
+          "h": 0.55
+        }
+      },
+      "characters": [
+        {
+          "ref": "Raka-porter-v1 · tua kekar / Raka-Veyr-v1 · kurus rambut hitam",
+          "pose": "Hitam penuh, satu garis cahaya biru retak",
+          "expression": "Menahan beban"
+        }
+      ],
+      "background": "Lorong batu",
+      "action": "Hitam penuh, satu garis cahaya biru retak",
+      "axis": "right",
+      "continuity": "Raka porter dan Raka Veyr beda tubuh; arah gerak kiri ke kanan.",
+      "transition": "cut",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1350,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 120,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda",
+        "balon dialog",
+        "huruf acak"
+      ],
+      "bubbles": [],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P013",
+      "version": 1,
+      "prevId": "P012",
+      "sceneId": "SC04",
+      "beatIds": [
+        "B13"
+      ],
+      "title": "Raka bangun di ranjang, bau minyak rambut, perem",
+      "role": "establishing",
+      "shot": "wide",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Raka bangun di ranjang, bau minyak rambut, perempuan tua menangis. Fokus utama kiri-tengah, ruang kosong kanan atas untuk balon.",
+        "focus": {
+          "x": 0.12,
+          "y": 0.35,
+          "w": 0.45,
+          "h": 0.55
+        }
+      },
+      "characters": [
+        {
+          "ref": "Raka-Veyr-v1 · kurus rambut hitam mata bengkak",
+          "pose": "Raka bangun di ranjang, bau minyak rambut, perempuan tua menangis",
+          "expression": "Menahan beban"
+        }
+      ],
+      "background": "Kamar Raka Veyr",
+      "action": "Raka bangun di ranjang, bau minyak rambut, perempuan tua menangis",
+      "axis": "right",
+      "continuity": "Raka porter dan Raka Veyr beda tubuh; arah gerak kiri ke kanan.",
+      "transition": "jump",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1350,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 120,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda",
+        "balon dialog",
+        "huruf acak"
+      ],
+      "bubbles": [],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P014",
+      "version": 1,
+      "prevId": "P013",
+      "sceneId": "SC04",
+      "beatIds": [
+        "B14"
+      ],
+      "title": "Tangan kurus mencari tali bahu yang tidak ada",
+      "role": "detail",
+      "shot": "close-up",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Tangan kurus mencari tali bahu yang tidak ada. Fokus utama kiri-tengah, ruang kosong kanan atas untuk balon.",
+        "focus": {
+          "x": 0.12,
+          "y": 0.35,
+          "w": 0.45,
+          "h": 0.55
+        }
+      },
+      "characters": [
+        {
+          "ref": "Raka-Veyr-v1 · kurus rambut hitam mata bengkak",
+          "pose": "Tangan kurus mencari tali bahu yang tidak ada",
+          "expression": "Menahan beban"
+        }
+      ],
+      "background": "Kamar Raka Veyr",
+      "action": "Tangan kurus mencari tali bahu yang tidak ada",
+      "axis": "right",
+      "continuity": "Raka porter dan Raka Veyr beda tubuh; arah gerak kiri ke kanan.",
+      "transition": "cut",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1350,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 120,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda",
+        "balon dialog",
+        "huruf acak"
+      ],
+      "bubbles": [],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P015",
+      "version": 1,
+      "prevId": "P014",
+      "sceneId": "SC04",
+      "beatIds": [
+        "B15"
+      ],
+      "title": "Cermin: pemuda kurus bermata bengkak menatap Rak",
+      "role": "dialogue",
+      "shot": "medium",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Cermin: pemuda kurus bermata bengkak menatap Raka. Fokus utama kiri-tengah, ruang kosong kanan atas untuk balon.",
+        "focus": {
+          "x": 0.12,
+          "y": 0.35,
+          "w": 0.45,
+          "h": 0.55
+        }
+      },
+      "characters": [
+        {
+          "ref": "Raka-Veyr-v1 · kurus rambut hitam mata bengkak",
+          "pose": "Cermin: pemuda kurus bermata bengkak menatap Raka",
+          "expression": "Menahan beban"
+        }
+      ],
+      "background": "Kamar Raka Veyr",
+      "action": "Cermin: pemuda kurus bermata bengkak menatap Raka",
+      "axis": "right",
+      "continuity": "Raka porter dan Raka Veyr beda tubuh; arah gerak kiri ke kanan.",
+      "transition": "cut",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1350,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 120,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda",
+        "balon dialog",
+        "huruf acak"
+      ],
+      "bubbles": [
+        {
+          "id": "T01",
+          "kind": "dialogue",
+          "text": "Jangan bangun dulu, Tuan Muda.",
+          "box": {
+            "x": 0.08,
+            "y": 0.07,
+            "w": 0.55,
+            "h": 0.18
+          },
+          "fontPx": 38,
+          "fg": "#151718",
+          "bg": "#ffffff"
+        }
+      ],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P016",
+      "version": 1,
+      "prevId": "P015",
+      "sceneId": "SC04",
+      "beatIds": [
+        "B16"
+      ],
+      "title": "Bekas tali gantung di leher pemuda cermin",
+      "role": "dialogue",
+      "shot": "close-up",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Bekas tali gantung di leher pemuda cermin. Fokus utama kiri-tengah, ruang kosong kanan atas untuk balon.",
+        "focus": {
+          "x": 0.12,
+          "y": 0.35,
+          "w": 0.45,
+          "h": 0.55
+        }
+      },
+      "characters": [
+        {
+          "ref": "Raka-Veyr-v1 · kurus rambut hitam mata bengkak",
+          "pose": "Bekas tali gantung di leher pemuda cermin",
+          "expression": "Menahan beban"
+        }
+      ],
+      "background": "Kamar Raka Veyr",
+      "action": "Bekas tali gantung di leher pemuda cermin",
+      "axis": "right",
+      "continuity": "Raka porter dan Raka Veyr beda tubuh; arah gerak kiri ke kanan.",
+      "transition": "cut",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1350,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 120,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda",
+        "balon dialog",
+        "huruf acak"
+      ],
+      "bubbles": [
+        {
+          "id": "T01",
+          "kind": "dialogue",
+          "text": "Raka Veyr. Tuan Muda Raka Veyr.",
+          "box": {
+            "x": 0.08,
+            "y": 0.07,
+            "w": 0.55,
+            "h": 0.18
+          },
+          "fontPx": 38,
+          "fg": "#151718",
+          "bg": "#ffffff"
+        }
+      ],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P017",
+      "version": 1,
+      "prevId": "P016",
+      "sceneId": "SC05",
+      "beatIds": [
+        "B17"
+      ],
+      "title": "Ingatan tubuh asing: meja judi, surat utang, pap",
+      "role": "establishing",
+      "shot": "wide",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Ingatan tubuh asing: meja judi, surat utang, papan nama miring. Fokus utama kiri-tengah, ruang kosong kanan atas untuk balon.",
+        "focus": {
+          "x": 0.12,
+          "y": 0.35,
+          "w": 0.45,
+          "h": 0.55
+        }
+      },
+      "characters": [
+        {
+          "ref": "Raka-Veyr-v1 · kurus rambut hitam mata bengkak",
+          "pose": "Ingatan tubuh asing: meja judi, surat utang, papan nama miring",
+          "expression": "Menahan beban"
+        }
+      ],
+      "background": "Kamar Raka Veyr",
+      "action": "Ingatan tubuh asing: meja judi, surat utang, papan nama miring",
+      "axis": "right",
+      "continuity": "Raka porter dan Raka Veyr beda tubuh; arah gerak kiri ke kanan.",
+      "transition": "jump",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1350,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 120,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda",
+        "balon dialog",
+        "huruf acak"
+      ],
+      "bubbles": [],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P018",
+      "version": 1,
+      "prevId": "P017",
+      "sceneId": "SC05",
+      "beatIds": [
+        "B18"
+      ],
+      "title": "Angka biru berkedip lemah di sudut pandang",
+      "role": "detail",
+      "shot": "medium",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Angka biru berkedip lemah di sudut pandang. Fokus utama kiri-tengah, ruang kosong kanan atas untuk balon.",
+        "focus": {
+          "x": 0.12,
+          "y": 0.35,
+          "w": 0.45,
+          "h": 0.55
+        }
+      },
+      "characters": [
+        {
+          "ref": "Raka-Veyr-v1 · kurus rambut hitam mata bengkak",
+          "pose": "Angka biru berkedip lemah di sudut pandang",
+          "expression": "Menahan beban"
+        }
+      ],
+      "background": "Kamar Raka Veyr",
+      "action": "Angka biru berkedip lemah di sudut pandang",
+      "axis": "right",
+      "continuity": "Raka porter dan Raka Veyr beda tubuh; arah gerak kiri ke kanan.",
+      "transition": "cut",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1350,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 120,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda",
+        "balon dialog",
+        "huruf acak"
+      ],
+      "bubbles": [
+        {
+          "id": "T01",
+          "kind": "narration",
+          "text": "[Level: 1] [Beban yang Diingat: aktif]",
+          "box": {
+            "x": 0.08,
+            "y": 0.07,
+            "w": 0.55,
+            "h": 0.18
+          },
+          "fontPx": 38,
+          "fg": "#151718",
+          "bg": "#ffffff"
+        }
+      ],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P019",
+      "version": 1,
+      "prevId": "P018",
+      "sceneId": "SC05",
+      "beatIds": [
+        "B19"
+      ],
+      "title": "Raka menyentuh wajah asing itu, cermin meniru",
+      "role": "detail",
+      "shot": "medium",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Raka menyentuh wajah asing itu, cermin meniru. Fokus utama kiri-tengah, ruang kosong kanan atas untuk balon.",
+        "focus": {
+          "x": 0.12,
+          "y": 0.35,
+          "w": 0.45,
+          "h": 0.55
+        }
+      },
+      "characters": [
+        {
+          "ref": "Raka-Veyr-v1 · kurus rambut hitam mata bengkak",
+          "pose": "Raka menyentuh wajah asing itu, cermin meniru",
+          "expression": "Menahan beban"
+        }
+      ],
+      "background": "Kamar Raka Veyr",
+      "action": "Raka menyentuh wajah asing itu, cermin meniru",
+      "axis": "right",
+      "continuity": "Raka porter dan Raka Veyr beda tubuh; arah gerak kiri ke kanan.",
+      "transition": "cut",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1350,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 120,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda",
+        "balon dialog",
+        "huruf acak"
+      ],
+      "bubbles": [
+        {
+          "id": "T01",
+          "kind": "narration",
+          "text": "Nama depannya sama. Sisanya milik orang lain.",
+          "box": {
+            "x": 0.08,
+            "y": 0.07,
+            "w": 0.55,
+            "h": 0.18
+          },
+          "fontPx": 38,
+          "fg": "#151718",
+          "bg": "#ffffff"
+        }
+      ],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P020",
+      "version": 1,
+      "prevId": "P019",
+      "sceneId": "SC05",
+      "beatIds": [
+        "B20"
+      ],
+      "title": "Aturan beban tiga syarat muncul, Raka menatap",
+      "role": "cliffhanger",
+      "shot": "close-up",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Aturan beban tiga syarat muncul, Raka menatap. Fokus utama kiri-tengah, ruang kosong kanan atas untuk balon.",
+        "focus": {
+          "x": 0.12,
+          "y": 0.35,
+          "w": 0.45,
+          "h": 0.55
+        }
+      },
+      "characters": [
+        {
+          "ref": "Raka-Veyr-v1 · kurus rambut hitam mata bengkak",
+          "pose": "Aturan beban tiga syarat muncul, Raka menatap",
+          "expression": "Menahan beban"
+        }
+      ],
+      "background": "Kamar Raka Veyr",
+      "action": "Aturan beban tiga syarat muncul, Raka menatap",
+      "axis": "right",
+      "continuity": "Raka porter dan Raka Veyr beda tubuh; arah gerak kiri ke kanan.",
+      "transition": "cut",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1350,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 120,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda",
+        "balon dialog",
+        "huruf acak"
+      ],
+      "bubbles": [],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P021",
+      "version": 1,
+      "prevId": "P020",
+      "sceneId": "SC06",
+      "beatIds": [
+        "B21"
+      ],
+      "title": "Gudang Veyr, papan nama miring, porter bekerja",
+      "role": "establishing",
+      "shot": "wide",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Gudang Veyr, papan nama miring, porter bekerja. Fokus utama kiri-tengah, ruang kosong kanan atas untuk balon.",
+        "focus": {
+          "x": 0.12,
+          "y": 0.35,
+          "w": 0.45,
+          "h": 0.55
+        }
+      },
+      "characters": [
+        {
+          "ref": "Raka-Veyr-v1 · kurus rambut hitam mata bengkak",
+          "pose": "Gudang Veyr, papan nama miring, porter bekerja",
+          "expression": "Menahan beban"
+        }
+      ],
+      "background": "Gudang Veyr pelabuhan",
+      "action": "Gudang Veyr, papan nama miring, porter bekerja",
+      "axis": "right",
+      "continuity": "Raka porter dan Raka Veyr beda tubuh; arah gerak kiri ke kanan.",
+      "transition": "jump",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1350,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 120,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda",
+        "balon dialog",
+        "huruf acak"
+      ],
+      "bubbles": [],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P022",
+      "version": 1,
+      "prevId": "P021",
+      "sceneId": "SC06",
+      "beatIds": [
+        "B22"
+      ],
+      "title": "Raka Veyr kurus mengangkat karung pertama",
+      "role": "action",
+      "shot": "medium",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Raka Veyr kurus mengangkat karung pertama. Fokus utama kiri-tengah, ruang kosong kanan atas untuk balon.",
+        "focus": {
+          "x": 0.12,
+          "y": 0.35,
+          "w": 0.45,
+          "h": 0.55
+        }
+      },
+      "characters": [
+        {
+          "ref": "Raka-Veyr-v1 · kurus rambut hitam mata bengkak",
+          "pose": "Raka Veyr kurus mengangkat karung pertama",
+          "expression": "Menahan beban"
+        }
+      ],
+      "background": "Gudang Veyr pelabuhan",
+      "action": "Raka Veyr kurus mengangkat karung pertama",
+      "axis": "right",
+      "continuity": "Raka porter dan Raka Veyr beda tubuh; arah gerak kiri ke kanan.",
+      "transition": "cut",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1350,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 120,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda",
+        "balon dialog",
+        "huruf acak"
+      ],
+      "bubbles": [],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P023",
+      "version": 1,
+      "prevId": "P022",
+      "sceneId": "SC06",
+      "beatIds": [
+        "B23"
+      ],
+      "title": "Label penerima pada karung terbaca jelas",
+      "role": "detail",
+      "shot": "close-up",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Label penerima pada karung terbaca jelas. Fokus utama kiri-tengah, ruang kosong kanan atas untuk balon.",
+        "focus": {
+          "x": 0.12,
+          "y": 0.35,
+          "w": 0.45,
+          "h": 0.55
+        }
+      },
+      "characters": [
+        {
+          "ref": "Raka-Veyr-v1 · kurus rambut hitam mata bengkak",
+          "pose": "Label penerima pada karung terbaca jelas",
+          "expression": "Menahan beban"
+        }
+      ],
+      "background": "Gudang Veyr pelabuhan",
+      "action": "Label penerima pada karung terbaca jelas",
+      "axis": "right",
+      "continuity": "Raka porter dan Raka Veyr beda tubuh; arah gerak kiri ke kanan.",
+      "transition": "cut",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1350,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 120,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda",
+        "balon dialog",
+        "huruf acak"
+      ],
+      "bubbles": [],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P024",
+      "version": 1,
+      "prevId": "P023",
+      "sceneId": "SC06",
+      "beatIds": [
+        "B24"
+      ],
+      "title": "Angka level berkedip naik, porter lain menoleh",
+      "role": "cliffhanger",
+      "shot": "medium",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Angka level berkedip naik, porter lain menoleh. Fokus utama kiri-tengah, ruang kosong kanan atas untuk balon.",
+        "focus": {
+          "x": 0.12,
+          "y": 0.35,
+          "w": 0.45,
+          "h": 0.55
+        }
+      },
+      "characters": [
+        {
+          "ref": "Raka-Veyr-v1 · kurus rambut hitam mata bengkak",
+          "pose": "Angka level berkedip naik, porter lain menoleh",
+          "expression": "Menahan beban"
+        }
+      ],
+      "background": "Gudang Veyr pelabuhan",
+      "action": "Angka level berkedip naik, porter lain menoleh",
+      "axis": "right",
+      "continuity": "Raka porter dan Raka Veyr beda tubuh; arah gerak kiri ke kanan.",
+      "transition": "cut",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1350,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 120,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda",
+        "balon dialog",
+        "huruf acak"
+      ],
+      "bubbles": [],
+      "status": "draft",
+      "comments": []
+    }
+  ]
+}

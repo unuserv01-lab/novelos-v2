@@ -1,0 +1,12 @@
+test_gap (test_qa.Test.test_gap) ... ok
+test_gate (test_qa.Test.test_gate) ... ok
+test_license (test_qa.Test.test_license) ... ok
+test_outputs (test_qa.Test.test_outputs) ... ok
+test_quote (test_qa.Test.test_quote) ... ok
+test_repeat (test_qa.Test.test_repeat) ... ok
+test_subtitle (test_qa.Test.test_subtitle) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.048s
+
+OK

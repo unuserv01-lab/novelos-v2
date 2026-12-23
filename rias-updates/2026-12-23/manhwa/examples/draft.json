@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 1,
+  "id": "peron-01",
+  "version": 1,
+  "title": "Peron Terakhir",
+  "styleRef": "Noir hujan · tinta biru minyak dan cahaya ambar",
+  "reading": "ltr",
+  "scenes": [
+    {
+      "id": "SC01",
+      "excerpt": "Hujan belum reda ketika Lila kembali ke peron yang ditutup sepuluh tahun lalu. Dari rel gelap terdengar peluit. Kunci kuningan di tangannya bergetar. Ia melompat meraih pintu kereta yang mulai menutup. Di balik kaca, pantulan matanya membeku. Adiknya menempelkan telapak tangan ke jendela. Anak itu tak bertambah usia sehari pun.",
+      "locationRef": "Stasiun Kota · peron 3",
+      "time": "Malam, hujan",
+      "beats": [
+        {
+          "id": "B01",
+          "text": "Lila kembali ke peron lama di tengah hujan.",
+          "role": "establishing"
+        },
+        {
+          "id": "B02",
+          "text": "Lila menoleh ke arah bunyi peluit.",
+          "role": "dialogue"
+        },
+        {
+          "id": "B03",
+          "text": "Kunci kuningan bergetar di telapak Lila.",
+          "role": "detail"
+        },
+        {
+          "id": "B04",
+          "text": "Lila melompat meraih pintu yang menutup.",
+          "role": "action"
+        },
+        {
+          "id": "B05",
+          "text": "Mata Lila membeku. Tahan satu ketukan.",
+          "role": "silence"
+        },
+        {
+          "id": "B06",
+          "text": "Adiknya menatap dari balik kaca. Ia tetap anak-anak.",
+          "role": "cliffhanger"
+        }
+      ]
+    }
+  ],
+  "panels": [
+    {
+      "id": "P001",
+      "version": 1,
+      "prevId": null,
+      "sceneId": "SC01",
+      "beatIds": [
+        "B01"
+      ],
+      "title": "Lila kembali ke peron lama di tengah huj",
+      "role": "establishing",
+      "shot": "wide",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Subjek di tengah, sisakan ruang teks di atas",
+        "focus": {
+          "x": 0.28,
+          "y": 0.34,
+          "w": 0.44,
+          "h": 0.38
+        }
+      },
+      "characters": [],
+      "background": "Stasiun Kota · peron 3 · Malam, hujan",
+      "action": "Lila kembali ke peron lama di tengah hujan.",
+      "axis": "neutral",
+      "continuity": "Pertahankan kostum, properti, cuaca dan orientasi shot sebelumnya.",
+      "transition": "cut",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1080,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 96,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda"
+      ],
+      "bubbles": [],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P002",
+      "version": 1,
+      "prevId": "P001",
+      "sceneId": "SC01",
+      "beatIds": [
+        "B02"
+      ],
+      "title": "Lila menoleh ke arah bunyi peluit.",
+      "role": "dialogue",
+      "shot": "medium",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Subjek di tengah, sisakan ruang teks di atas",
+        "focus": {
+          "x": 0.28,
+          "y": 0.34,
+          "w": 0.44,
+          "h": 0.38
+        }
+      },
+      "characters": [],
+      "background": "Stasiun Kota · peron 3 · Malam, hujan",
+      "action": "Lila menoleh ke arah bunyi peluit.",
+      "axis": "neutral",
+      "continuity": "Pertahankan kostum, properti, cuaca dan orientasi shot sebelumnya.",
+      "transition": "cut",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1080,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 96,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda"
+      ],
+      "bubbles": [],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P003",
+      "version": 1,
+      "prevId": "P002",
+      "sceneId": "SC01",
+      "beatIds": [
+        "B03"
+      ],
+      "title": "Kunci kuningan bergetar di telapak Lila.",
+      "role": "detail",
+      "shot": "insert",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Subjek di tengah, sisakan ruang teks di atas",
+        "focus": {
+          "x": 0.28,
+          "y": 0.34,
+          "w": 0.44,
+          "h": 0.38
+        }
+      },
+      "characters": [],
+      "background": "Stasiun Kota · peron 3 · Malam, hujan",
+      "action": "Kunci kuningan bergetar di telapak Lila.",
+      "axis": "neutral",
+      "continuity": "Pertahankan kostum, properti, cuaca dan orientasi shot sebelumnya.",
+      "transition": "cut",
+      "pace": "normal",
+      "size": {
+        "width": 1080,
+        "height": 1080,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 96,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda"
+      ],
+      "bubbles": [],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P004",
+      "version": 1,
+      "prevId": "P003",
+      "sceneId": "SC01",
+      "beatIds": [
+        "B04"
+      ],
+      "title": "Lila melompat meraih pintu yang menutup.",
+      "role": "action",
+      "shot": "medium",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Subjek di tengah, sisakan ruang teks di atas",
+        "focus": {
+          "x": 0.28,
+          "y": 0.34,
+          "w": 0.44,
+          "h": 0.38
+        }
+      },
+      "characters": [],
+      "background": "Stasiun Kota · peron 3 · Malam, hujan",
+      "action": "Lila melompat meraih pintu yang menutup.",
+      "axis": "neutral",
+      "continuity": "Pertahankan kostum, properti, cuaca dan orientasi shot sebelumnya.",
+      "transition": "cut",
+      "pace": "fast",
+      "size": {
+        "width": 1080,
+        "height": 1080,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 40,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda"
+      ],
+      "bubbles": [],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P005",
+      "version": 1,
+      "prevId": "P004",
+      "sceneId": "SC01",
+      "beatIds": [
+        "B05"
+      ],
+      "title": "Mata Lila membeku. Tahan satu ketukan.",
+      "role": "silence",
+      "shot": "medium",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Subjek di tengah, sisakan ruang teks di atas",
+        "focus": {
+          "x": 0.28,
+          "y": 0.34,
+          "w": 0.44,
+          "h": 0.38
+        }
+      },
+      "characters": [],
+      "background": "Stasiun Kota · peron 3 · Malam, hujan",
+      "action": "Mata Lila membeku. Tahan satu ketukan.",
+      "axis": "neutral",
+      "continuity": "Pertahankan kostum, properti, cuaca dan orientasi shot sebelumnya.",
+      "transition": "cut",
+      "pace": "hold",
+      "size": {
+        "width": 1080,
+        "height": 1080,
+        "fullBleed": false
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 180,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda"
+      ],
+      "bubbles": [],
+      "status": "draft",
+      "comments": []
+    },
+    {
+      "id": "P006",
+      "version": 1,
+      "prevId": "P005",
+      "sceneId": "SC01",
+      "beatIds": [
+        "B06"
+      ],
+      "title": "Adiknya menatap dari balik kaca. Ia teta",
+      "role": "cliffhanger",
+      "shot": "medium",
+      "angle": "eye-level",
+      "composition": {
+        "description": "Subjek di tengah, sisakan ruang teks di atas",
+        "focus": {
+          "x": 0.28,
+          "y": 0.34,
+          "w": 0.44,
+          "h": 0.38
+        }
+      },
+      "characters": [],
+      "background": "Stasiun Kota · peron 3 · Malam, hujan",
+      "action": "Adiknya menatap dari balik kaca. Ia tetap anak-anak.",
+      "axis": "neutral",
+      "continuity": "Pertahankan kostum, properti, cuaca dan orientasi shot sebelumnya.",
+      "transition": "cut",
+      "pace": "hold",
+      "size": {
+        "width": 1080,
+        "height": 1440,
+        "fullBleed": true
+      },
+      "safeArea": {
+        "x": 0.06,
+        "y": 0.06,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "gutterAfter": 0,
+      "negative": [
+        "teks tertanam",
+        "watermark",
+        "objek ganda"
+      ],
+      "bubbles": [],
+      "status": "draft",
+      "comments": []
+    }
+  ]
+}

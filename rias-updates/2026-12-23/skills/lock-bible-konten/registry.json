@@ -1,0 +1,51 @@
+{
+  "diperbarui": "2026-12-23",
+  "narasi": [
+    {
+      "catatan": "Founder 23 Des 2026: narasi Kebebasan yang diganti, Short tetap. Narasi ini tidak boleh diambil ulang.",
+      "id": "NAR-001",
+      "judul": "Hook ponsel jam sebelas malam (definisi manusia v12 / Short Sartre x algoritma / hook lama Kebebasan)",
+      "status": "TERPAKAI",
+      "sumber": "production/script/apa-sebenarnya-definisi-manusia-final-v12.md; Short Kamis PROPOSED; production/script/apakah-kamu-benar-benar-bebas-memilih.md bagian Hook",
+      "teks": "Jam sebelas malam, kamu membuka ponsel hanya untuk mengecek satu pesan. Layar menyambutmu dengan video yang terasa dibuat khusus untuk kegelisahanmu. Kamu menontonnya. Video berikutnya sudah menunggu, lalu berikutnya, lalu berikutnya. Tiga puluh menit hilang. Kamu tidak ingat kapan kamu memutuskan untuk tinggal. Kamu hanya ingat perasaan bahwa semuanya berjalan sendiri, seolah jarimu bergerak mengikuti rel yang sudah dipasang orang lain. Kamu memilih untuk menyerahkan pilihanmu.",
+      "unsur_khas": [
+        "jam sebelas malam",
+        "mengecek satu pesan",
+        "tiga puluh menit hilang",
+        "memutuskan untuk tinggal",
+        "jarimu bergerak mengikuti rel",
+        "memilih untuk menyerahkan pilihanmu",
+        "video berikutnya sudah menunggu"
+      ]
+    },
+    {
+      "catatan": "Premis dan benturan tokoh episode ini terkunci sebagai riwayat; episode berikutnya wajib sudut baru.",
+      "id": "NAR-002",
+      "judul": "Arena definisi manusia Plato sampai Camus (video tayang 21 Des 2026)",
+      "status": "TERPAKAI",
+      "sumber": "https://youtu.be/BhgyIQ5V1tE",
+      "teks": "Plato dipermalukan seekor ayam tanpa bulu di arena definisi manusia.",
+      "unsur_khas": [
+        "plato dipermalukan seekor ayam",
+        "ayam tanpa bulu"
+      ]
+    },
+    {
+      "id": "NAR-003",
+      "judul": "Pembuka hari autopilot Kebebasan v5 (script ACC Founder 23 Des 2026, belum tayang)",
+      "status": "TERKUNCI",
+      "sumber": "production/script/apakah-kamu-benar-benar-bebas-memilih.md bagian 2 Hook; segmentasi production/kebebasan-video/v5-perbaikan/kerja-v5-acc/",
+      "teks": "Berapa banyak keputusan yang kamu buat hari ini, dan berapa banyak yang sudah dibuatkan untukmu sebelum kamu bangun? Alarm menentukan jam bangunmu. Jadwal menentukan jalanmu. Harga menentukan sarapanmu. Atasan menentukan senyummu di rapat pertama. Sore nanti kamu pulang membawa lelah yang terasa seperti pilihan, padahal hampir semua gerakmu hari ini mengikuti peta yang digambar orang lain. Sartre menatap harimu dan berkata, kamu tetap bebas, kamu dikutuk untuk bebas. Algoritma tertawa dari layar di sakumu, pilihanmu sudah kuprediksi sejak semalam. Takdir menunggu di pintu, menanyakan bagian mana dari hidupmu yang pernah kamu pilih sejak awal.",
+      "unsur_khas": [
+        "sudah dibuatkan untukmu sebelum kamu bangun",
+        "alarm menentukan jam bangunmu",
+        "atasan menentukan senyummu di rapat pertama",
+        "peta yang digambar orang lain",
+        "algoritma tertawa dari layar di sakumu",
+        "takdir menunggu di pintu"
+      ],
+      "catatan": "Checker LOLOS 23 Des 2026 (frasa4 0.0, kata isi 0.129, temuan kosong) terhadap NAR-001/NAR-002 sebelum registrasi. Script ACC Founder 23 Des 2026 09.59 WIB; status naik TERPAKAI sesudah tayang. Publikasi/render final tetap menunggu ACC hasil penuh."
+    }
+  ],
+  "versi": "1.0.0"
+}
