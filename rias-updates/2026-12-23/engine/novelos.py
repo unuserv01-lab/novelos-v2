@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""NovelOS Engine 1.0.0 (EXPERIMENTAL) — Rivalisme Content Production.
+"""NovelOS Engine 1.1.0 (EXPERIMENTAL) — Rivalisme Content Production.
 
 Pipeline: BIBLE -> TULIS -> GATE -> AUDIT (Astra Auditor Lokal 1.0.0)
           -> INTEROGASI -> REVISI -> AUDIT ULANG -> REVIEW FOUNDER.
@@ -11,6 +11,11 @@ Prinsip terkunci Founder (22 Des 2026):
 - Skor alat heuristik, bukan pengganti penilaian editorial Astra/Founder.
 - Engine TIDAK pernah mempublikasikan. Publikasi = ACC eksplisit Founder.
 - Formula "bukan X, melainkan Y" dilarang total di naskah Rias.
+- Perubahan bible/rencana menandai bab terdampak STALE (plan_revision);
+  bab STALE masuk interogasi sebelum dilanjutkan (1.1.0).
+- Field bible terkunci per tokoh/aturan tidak berubah diam-diam;
+  patch sesudah bab berjalan hanya usulan, konflik dilaporkan (1.1.0).
+- Foreshadow ledger: janji/payoff dengan gate tenggat bab (1.1.0).
 
 Stdlib saja. Auditor Astra di vendor/astra-auditor-1.0.0 (kode Astra,
 tidak diubah; lihat README di folder itu untuk atribusi & batasan).
@@ -27,7 +32,7 @@ import zipfile
 from datetime import datetime, timezone
 from pathlib import Path
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 ROOT = Path(__file__).resolve().parent
 AUDITOR = ROOT / "vendor" / "astra-auditor-1.0.0" / "astra.py"
 
@@ -105,11 +110,33 @@ def state_path(project):
     return Path(project) / ".novelos" / "state.json"
 
 
+def ensure_state_defaults(state):
+    # State proyek lama (1.0.0) tetap terbaca: field 1.1.0 diisi default.
+    state.setdefault("plan_revision", 1)
+    state.setdefault("chapters", {})
+    state.setdefault("locked_fields", {})
+    state.setdefault("bible_patch_proposals", [])
+    state.setdefault("foreshadow_ledger", [])
+    return state
+
+
 def load_state(project):
     p = state_path(project)
     if not p.exists():
         sys.exit(f"Belum ada proyek NovelOS di {project} (jalankan init dulu).")
-    return json.loads(p.read_text(encoding="utf-8"))
+    return ensure_state_defaults(json.loads(p.read_text(encoding="utf-8")))
+
+
+def stale_chapters(state):
+    return sorted(int(n) for n, c in state.get("chapters", {}).items()
+                  if c.get("status") == "STALE")
+
+
+def overdue_foreshadows(state, current_chapter):
+    return [f for f in state.get("foreshadow_ledger", [])
+            if not f.get("paid_chapter")
+            and f.get("deadline_chapter") is not None
+            and f["deadline_chapter"] < current_chapter]
 
 
 def save_state(project, state):
@@ -155,9 +182,10 @@ def cmd_init(args):
         f.parent.mkdir(parents=True, exist_ok=True)
         if not f.exists():
             f.write_text(tpl.format(title=args.title), encoding="utf-8")
-    state = {"engine": VERSION, "title": args.title, "genre": args.genre,
-             "stage": "BIBLE", "bible_locked": False, "created": now_iso(),
-             "audit_runs": [], "history": []}
+    state = ensure_state_defaults(
+        {"engine": VERSION, "title": args.title, "genre": args.genre,
+         "stage": "BIBLE", "bible_locked": False, "created": now_iso(),
+         "audit_runs": [], "history": []})
     log_event(state, "init", args.title)
     save_state(project, state)
     print(f"Proyek '{args.title}' dibuat di {project}")
@@ -465,6 +493,227 @@ def cmd_package(args):
     return 0
 
 
+# ------------------------------------------------- plan_revision / STALE
+def cmd_plan_revise(args):
+    """Perubahan bible/rencana: naikkan plan_revision, tandai bab STALE."""
+    state = load_state(args.dir)
+    try:
+        affected = sorted({int(x) for x in args.bab.split(",") if x.strip()})
+    except ValueError:
+        sys.exit("--bab harus daftar nomor, mis. --bab 3,5,7")
+    if not affected:
+        sys.exit("--bab kosong: sebutkan bab yang terdampak perubahan rencana.")
+    state["plan_revision"] += 1
+    rev = state["plan_revision"]
+    for n in affected:
+        entry = state["chapters"].setdefault(str(n), {})
+        entry.update({"status": "STALE", "plan_revision": rev,
+                      "stale_reason": args.alasan, "stale_at": now_iso()})
+        entry.pop("cleared_at", None)
+    log_event(state, "plan_revise",
+              f"rev {rev} bab {affected}: {args.alasan}")
+    save_state(args.dir, state)
+    print(f"plan_revision -> {rev}. Bab STALE: {affected} "
+          f"(alasan: {args.alasan})")
+    print("Bab STALE masuk interogasi editorial sebelum dilanjutkan; "
+          "bersihkan dengan: novelos.py chapter-clear-stale <dir> "
+          '--bab N --jawaban "..."')
+    return 0
+
+
+def cmd_chapter_clear_stale(args):
+    """Bab STALE hanya bersih sesudah jawaban interogasi dicatat."""
+    state = load_state(args.dir)
+    entry = state["chapters"].get(str(args.bab))
+    if not entry or entry.get("status") != "STALE":
+        print(f"Bab {args.bab} tidak STALE; tidak ada yang dibersihkan.")
+        return 0
+    if not args.jawaban.strip():
+        sys.exit("DITOLAK: jawaban interogasi wajib dicatat (--jawaban).")
+    entry.update({"status": "OK", "cleared_at": now_iso(),
+                  "interrogation_answer": args.jawaban,
+                  "plan_revision": state["plan_revision"]})
+    log_event(state, "chapter_clear_stale",
+              f"bab {args.bab} rev {state['plan_revision']}")
+    save_state(args.dir, state)
+    print(f"Bab {args.bab} bersih dari STALE "
+          f"(plan_revision {state['plan_revision']}).")
+    return 0
+
+
+# ------------------------------------------------- locked-field bible
+def write_locked_fields_md(project, state):
+    lines = ["# Field Bible Terkunci", "",
+             "Field di sini tidak berubah diam-diam. Patch yang konflik",
+             "hanya berstatus usulan sampai ACC Founder.", ""]
+    if state["locked_fields"]:
+        for field in sorted(state["locked_fields"]):
+            rec = state["locked_fields"][field]
+            lines.append(f"- **{field}**: {rec['value']} "
+                         f"(dikunci {rec['locked_at']})")
+    else:
+        lines.append("- (belum ada field terkunci)")
+    proposals = [p for p in state["bible_patch_proposals"]
+                 if p["status"] == "USULAN"]
+    lines += ["", "## Usulan patch menunggu ACC Founder", ""]
+    if proposals:
+        for p in proposals:
+            lines.append(f"- [{p['id']}] **{p['field']}**: "
+                         f"'{p['old_value']}' -> '{p['new_value']}' "
+                         f"(konflik, belum diterapkan)")
+    else:
+        lines.append("- (tidak ada)")
+    f = Path(project) / "bible" / "LOCKED-FIELDS.md"
+    f.parent.mkdir(parents=True, exist_ok=True)
+    f.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def cmd_bible_field_lock(args):
+    state = load_state(args.dir)
+    existing = state["locked_fields"].get(args.field)
+    if existing and existing["value"] != args.value:
+        sys.exit(f"DITOLAK: field '{args.field}' sudah terkunci dengan "
+                 f"nilai lain. Pakai bible-field-patch, konfliknya "
+                 f"dilaporkan sebagai usulan.")
+    state["locked_fields"][args.field] = {
+        "value": args.value, "locked_at": now_iso(),
+        "plan_revision": state["plan_revision"]}
+    log_event(state, "bible_field_lock", args.field)
+    save_state(args.dir, state)
+    write_locked_fields_md(args.dir, state)
+    print(f"Field terkunci: {args.field} = {args.value}")
+    return 0
+
+
+def cmd_bible_field_patch(args):
+    state = load_state(args.dir)
+    locked = state["locked_fields"].get(args.field)
+    chapters_started = bool(chapters_in(Path(args.dir) / "bab"))
+    if locked and locked["value"] != args.value:
+        # Terkunci: tidak berubah diam-diam, sesudah bab berjalan pun
+        # patch hanya usulan dan konfliknya dilaporkan.
+        pid = f"P{len(state['bible_patch_proposals']) + 1:03d}"
+        state["bible_patch_proposals"].append({
+            "id": pid, "field": args.field,
+            "old_value": locked["value"], "new_value": args.value,
+            "status": "USULAN", "at": now_iso(),
+            "chapters_started": chapters_started})
+        log_event(state, "bible_field_patch_conflict",
+                  f"{pid} {args.field}")
+        save_state(args.dir, state)
+        write_locked_fields_md(args.dir, state)
+        print(f"KONFLIK field terkunci '{args.field}': "
+              f"'{locked['value']}' tidak diubah. Patch dicatat sebagai "
+              f"usulan {pid}, menunggu ACC Founder "
+              f"(bible-field-approve --proposal {pid} --acc-founder).")
+        return 1
+    if locked:
+        print(f"Field '{args.field}' sudah bernilai sama; tidak ada patch.")
+        return 0
+    state["locked_fields"][args.field] = {
+        "value": args.value, "locked_at": now_iso(),
+        "plan_revision": state["plan_revision"]}
+    log_event(state, "bible_field_set", args.field)
+    save_state(args.dir, state)
+    write_locked_fields_md(args.dir, state)
+    print(f"Field '{args.field}' belum terkunci; nilai dicatat dan "
+          f"sekarang terkunci: {args.value}")
+    return 0
+
+
+def cmd_bible_field_approve(args):
+    if not args.acc_founder:
+        sys.exit("DITOLAK: menerapkan usulan patch field terkunci butuh "
+                 "ACC eksplisit Founder (--acc-founder).")
+    state = load_state(args.dir)
+    proposal = next((p for p in state["bible_patch_proposals"]
+                     if p["id"] == args.proposal), None)
+    if not proposal or proposal["status"] != "USULAN":
+        sys.exit(f"Usulan {args.proposal} tidak ditemukan / tidak USULAN.")
+    proposal["status"] = "DISETUJUI"
+    proposal["approved_at"] = now_iso()
+    state["locked_fields"][proposal["field"]] = {
+        "value": proposal["new_value"], "locked_at": now_iso(),
+        "plan_revision": state["plan_revision"]}
+    log_event(state, "bible_field_patch_approved",
+              f"{args.proposal} {proposal['field']}")
+    save_state(args.dir, state)
+    write_locked_fields_md(args.dir, state)
+    print(f"Usulan {args.proposal} diterapkan: {proposal['field']} = "
+          f"{proposal['new_value']}. Bab yang terdampak perubahan ini "
+          f"tandai STALE lewat plan-revise.")
+    return 0
+
+
+# ------------------------------------------------- foreshadow ledger
+def cmd_foreshadow_add(args):
+    state = load_state(args.dir)
+    if args.tenggat_bab < args.ditanam_bab:
+        sys.exit("DITOLAK: tenggat payoff sebelum bab penanaman.")
+    fid = args.id or f"F{len(state['foreshadow_ledger']) + 1:03d}"
+    if any(f["id"] == fid for f in state["foreshadow_ledger"]):
+        sys.exit(f"ID foreshadow {fid} sudah ada di ledger.")
+    state["foreshadow_ledger"].append({
+        "id": fid, "promise": args.janji,
+        "planted_chapter": args.ditanam_bab,
+        "deadline_chapter": args.tenggat_bab,
+        "paid_chapter": None, "added_at": now_iso()})
+    log_event(state, "foreshadow_add",
+              f"{fid} tanam bab {args.ditanam_bab} tenggat {args.tenggat_bab}")
+    save_state(args.dir, state)
+    print(f"Foreshadow {fid} dicatat: '{args.janji}' ditanam bab "
+          f"{args.ditanam_bab}, tenggat payoff bab {args.tenggat_bab}.")
+    return 0
+
+
+def cmd_foreshadow_payoff(args):
+    state = load_state(args.dir)
+    entry = next((f for f in state["foreshadow_ledger"]
+                  if f["id"] == args.id), None)
+    if not entry:
+        sys.exit(f"Foreshadow {args.id} tidak ada di ledger.")
+    if entry["paid_chapter"]:
+        print(f"Foreshadow {args.id} sudah terbayar di bab "
+              f"{entry['paid_chapter']}.")
+        return 0
+    entry["paid_chapter"] = args.bab
+    entry["paid_at"] = now_iso()
+    late = args.bab > entry["deadline_chapter"]
+    log_event(state, "foreshadow_payoff",
+              f"{args.id} bab {args.bab}" + (" TERLAMBAT" if late else ""))
+    save_state(args.dir, state)
+    print(f"Foreshadow {args.id} terbayar di bab {args.bab}"
+          + (f" — TERLAMBAT dari tenggat bab {entry['deadline_chapter']}."
+             if late else "."))
+    return 0
+
+
+def cmd_foreshadow_check(args):
+    state = load_state(args.dir)
+    current = args.bab_sekarang
+    if current is None:
+        nums = [n for n, _ in chapters_in(Path(args.dir) / "bab")
+                if n is not None]
+        current = max(nums) if nums else 0
+    unpaid = [f for f in state["foreshadow_ledger"]
+              if not f["paid_chapter"]]
+    overdue = overdue_foreshadows(state, current)
+    due = [f for f in unpaid if f["deadline_chapter"] == current]
+    print(f"FORESHADOW LEDGER {args.dir}: bab sekarang {current}, "
+          f"{len(state['foreshadow_ledger'])} janji, "
+          f"{len(unpaid)} belum terbayar")
+    for f in unpaid:
+        mark = ("LEWAT TENGGAT" if f in overdue else
+                "TENGGAT BAB INI" if f in due else "terbuka")
+        print(f"  [{mark}] {f['id']}: '{f['promise']}' tanam bab "
+              f"{f['planted_chapter']}, tenggat bab {f['deadline_chapter']}")
+    if overdue:
+        print("GATE TENGGAT: FAIL — foreshadow lewat tenggat belum terbayar.")
+        return 1
+    print("GATE TENGGAT: PASS" + (" (ada yang tenggat bab ini)" if due else ""))
+    return 0
+
+
 # ---------------------------------------------------------------- status/stage
 def cmd_status(args):
     state = load_state(args.dir)
@@ -475,6 +724,17 @@ def cmd_status(args):
     if state["audit_runs"]:
         last = state["audit_runs"][-1]
         print(f"Audit terakhir: {last['label']} skor {last['score']:.2f}/10")
+    stale = stale_chapters(state)
+    print(f"plan_revision {state['plan_revision']} · bab STALE: "
+          f"{stale if stale else 'tidak ada'} · field terkunci: "
+          f"{len(state['locked_fields'])} · usulan patch: "
+          f"{sum(1 for p in state['bible_patch_proposals'] if p['status'] == 'USULAN')}")
+    nums = [n for n, _ in chs if n is not None]
+    overdue = overdue_foreshadows(state, max(nums) if nums else 0)
+    unpaid = sum(1 for f in state["foreshadow_ledger"]
+                 if not f["paid_chapter"])
+    print(f"Foreshadow: {unpaid} belum terbayar"
+          + (f", LEWAT TENGGAT: {[f['id'] for f in overdue]}" if overdue else ""))
     print("Berikutnya:", NEXT_STEP[state["stage"]])
     return 0
 
@@ -488,6 +748,19 @@ def cmd_stage(args):
         sys.exit("DITOLAK: bible belum terkunci. Bible dulu, baru menulis.")
     if target == "REVIEW_FOUNDER" and not state["audit_runs"]:
         sys.exit("DITOLAK: belum ada run audit. Audit dulu sebelum review Founder.")
+    stale = stale_chapters(state)
+    if stale and target in ("REVISI", "AUDIT_ULANG", "REVIEW_FOUNDER"):
+        sys.exit(f"DITOLAK: bab STALE {stale} (plan_revision "
+                 f"{state['plan_revision']}) harus lewat interogasi dan "
+                 f"chapter-clear-stale dulu sebelum {target}.")
+    if target == "REVIEW_FOUNDER":
+        nums = [n for n, _ in chapters_in(Path(args.dir) / "bab")
+                if n is not None]
+        overdue = overdue_foreshadows(state, max(nums) if nums else 0)
+        if overdue:
+            sys.exit("DITOLAK: foreshadow lewat tenggat belum terbayar: "
+                     + ", ".join(f["id"] for f in overdue)
+                     + ". Bayar atau revisi tenggatnya lewat ledger dulu.")
     state["stage"] = target
     log_event(state, "stage", target)
     save_state(args.dir, state)
@@ -528,6 +801,56 @@ def main(argv=None):
     s = sub.add_parser("package", help="ZIP paket + manifest SHA-256")
     s.add_argument("path", nargs="+"); s.add_argument("-o", "--output", required=True)
     s.set_defaults(fn=cmd_package)
+
+    s = sub.add_parser("plan-revise",
+                       help="Perubahan bible/rencana: tandai bab STALE")
+    s.add_argument("dir"); s.add_argument("--bab", required=True,
+                   help="daftar bab terdampak, mis. 3,5,7")
+    s.add_argument("--alasan", required=True)
+    s.set_defaults(fn=cmd_plan_revise)
+
+    s = sub.add_parser("chapter-clear-stale",
+                       help="Bersihkan STALE sesudah interogasi dicatat")
+    s.add_argument("dir"); s.add_argument("--bab", type=int, required=True)
+    s.add_argument("--jawaban", required=True,
+                   help="jawaban interogasi editorial bab ini")
+    s.set_defaults(fn=cmd_chapter_clear_stale)
+
+    s = sub.add_parser("bible-field-lock",
+                       help="Kunci field bible per tokoh/aturan")
+    s.add_argument("dir"); s.add_argument("--field", required=True,
+                   help="mis. Tokoh.Raka.agenda")
+    s.add_argument("--value", required=True)
+    s.set_defaults(fn=cmd_bible_field_lock)
+
+    s = sub.add_parser("bible-field-patch",
+                       help="Patch field bible; konflik terkunci = usulan")
+    s.add_argument("dir"); s.add_argument("--field", required=True)
+    s.add_argument("--value", required=True)
+    s.set_defaults(fn=cmd_bible_field_patch)
+
+    s = sub.add_parser("bible-field-approve",
+                       help="Terapkan usulan patch (butuh ACC Founder)")
+    s.add_argument("dir"); s.add_argument("--proposal", required=True)
+    s.add_argument("--acc-founder", action="store_true")
+    s.set_defaults(fn=cmd_bible_field_approve)
+
+    s = sub.add_parser("foreshadow-add", help="Catat janji foreshadow")
+    s.add_argument("dir"); s.add_argument("--janji", required=True)
+    s.add_argument("--ditanam-bab", type=int, required=True)
+    s.add_argument("--tenggat-bab", type=int, required=True)
+    s.add_argument("--id")
+    s.set_defaults(fn=cmd_foreshadow_add)
+
+    s = sub.add_parser("foreshadow-payoff", help="Tandai foreshadow terbayar")
+    s.add_argument("dir"); s.add_argument("--id", required=True)
+    s.add_argument("--bab", type=int, required=True)
+    s.set_defaults(fn=cmd_foreshadow_payoff)
+
+    s = sub.add_parser("foreshadow-check",
+                       help="Gate tenggat foreshadow ledger")
+    s.add_argument("dir"); s.add_argument("--bab-sekarang", type=int)
+    s.set_defaults(fn=cmd_foreshadow_check)
 
     s = sub.add_parser("status", help="Status proyek")
     s.add_argument("dir"); s.set_defaults(fn=cmd_status)

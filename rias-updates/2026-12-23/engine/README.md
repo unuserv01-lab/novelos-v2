@@ -1,4 +1,4 @@
-# NovelOS Engine 1.0.0 — EXPERIMENTAL
+# NovelOS Engine 1.1.0 — EXPERIMENTAL
 
 Engine produksi novel Rivalisme dengan **Astra Auditor Lokal 1.0.0**
 terpasang di `vendor/astra-auditor-1.0.0/` (kode Astra, tidak diubah).
@@ -17,6 +17,11 @@ Aturan Founder yang ditegakkan engine:
 - Skor auditor heuristik — pemeriksa awal, bukan pengganti Astra/Founder.
 - Engine **tidak pernah mempublikasikan**. Publikasi = ACC eksplisit Founder.
 - Paket kirim selalu ber-SHA-256 + manifest (anti paket lama terkirim).
+- Perubahan bible/rencana menandai bab terdampak `STALE` lewat
+  `plan_revision`; bab STALE masuk interogasi sebelum dilanjutkan (1.1.0).
+- Field bible terkunci per tokoh/aturan tidak berubah diam-diam;
+  patch yang konflik hanya usulan sampai ACC Founder (1.1.0).
+- Foreshadow ledger mencatat janji/payoff dengan gate tenggat bab (1.1.0).
 
 ## Perintah
 
@@ -30,6 +35,14 @@ python3 novelos.py compare runs/bab01-10 runs/bab01-20
 python3 novelos.py package proyekku -o paket.zip   # + SHA-256
 python3 novelos.py status proyekku
 python3 novelos.py stage proyekku REVISI
+python3 novelos.py plan-revise proyekku --bab 3,5 --alasan "ending digeser"
+python3 novelos.py chapter-clear-stale proyekku --bab 3 --jawaban "INTENTIONAL: ..."
+python3 novelos.py bible-field-lock proyekku --field Tokoh.Raka.agenda --value "menebus utang adik"
+python3 novelos.py bible-field-patch proyekku --field Tokoh.Raka.agenda --value "merebut dermaga"
+python3 novelos.py bible-field-approve proyekku --proposal P001 --acc-founder
+python3 novelos.py foreshadow-add proyekku --janji "surat tanpa nama" --ditanam-bab 1 --tenggat-bab 3
+python3 novelos.py foreshadow-payoff proyekku --id F001 --bab 3
+python3 novelos.py foreshadow-check proyekku --bab-sekarang 3
 ```
 
 `audit` menerima folder bab, folder multi-novel, atau ZIP. Hasil per run:

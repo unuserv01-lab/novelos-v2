@@ -102,6 +102,62 @@ class NovelOSTest(unittest.TestCase):
             self.assertIn("MANIFEST-NOVELOS.json", z.namelist())
             self.assertIn("novel-uji/bab/bab-01.md", z.namelist())
 
+    def test_plan_revision_marks_stale_until_interrogated(self):
+        self.init(); self.fill_bible()
+        run("bible-check", str(self.proj), "--lock")
+        self.write_chapters()
+        out = run("plan-revise", str(self.proj), "--bab", "2,3",
+                  "--alasan", "ending digeser")
+        self.assertIn("plan_revision -> 2", out)
+        self.assertIn("STALE: [2, 3]", run("status", str(self.proj)))
+        run("stage", str(self.proj), "REVISI", expect=1)
+        run("chapter-clear-stale", str(self.proj), "--bab", "2",
+            "--jawaban", "INTENTIONAL: petunjuk bab 2 tetap dibayar bab 3")
+        self.assertIn("STALE: [3]", run("status", str(self.proj)))
+        run("chapter-clear-stale", str(self.proj), "--bab", "3",
+            "--jawaban", "ERROR: rancangan bab 3 disesuaikan")
+        self.assertIn("STALE: tidak ada", run("status", str(self.proj)))
+        run("stage", str(self.proj), "REVISI")
+
+    def test_locked_field_patch_is_proposal_not_silent_change(self):
+        self.init(); self.fill_bible()
+        run("bible-check", str(self.proj), "--lock")
+        self.write_chapters()
+        run("bible-field-lock", str(self.proj),
+            "--field", "Tokoh.Raka.agenda", "--value", "menebus utang adik")
+        out = run("bible-field-patch", str(self.proj),
+                  "--field", "Tokoh.Raka.agenda",
+                  "--value", "merebut dermaga", expect=1)
+        self.assertIn("KONFLIK", out)
+        self.assertIn("usulan P001", out)
+        locked = (self.proj / "bible" / "LOCKED-FIELDS.md").read_text()
+        self.assertIn("menebus utang adik", locked)
+        self.assertIn("menunggu ACC Founder", locked)
+        run("bible-field-approve", str(self.proj),
+            "--proposal", "P001", expect=1)
+        run("bible-field-approve", str(self.proj),
+            "--proposal", "P001", "--acc-founder")
+        locked = (self.proj / "bible" / "LOCKED-FIELDS.md").read_text()
+        self.assertIn("Tokoh.Raka.agenda**: merebut dermaga", locked)
+
+    def test_foreshadow_ledger_deadline_gate(self):
+        self.init(); self.fill_bible()
+        run("bible-check", str(self.proj), "--lock")
+        self.write_chapters()
+        run("foreshadow-add", str(self.proj), "--janji", "surat tanpa nama",
+            "--ditanam-bab", "1", "--tenggat-bab", "3")
+        out = run("foreshadow-check", str(self.proj),
+                  "--bab-sekarang", "3")
+        self.assertIn("TENGGAT BAB INI", out)
+        out = run("foreshadow-check", str(self.proj),
+                  "--bab-sekarang", "4", expect=1)
+        self.assertIn("LEWAT TENGGAT", out)
+        run("foreshadow-payoff", str(self.proj), "--id", "F001",
+            "--bab", "4")
+        out = run("foreshadow-check", str(self.proj),
+                  "--bab-sekarang", "4")
+        self.assertIn("GATE TENGGAT: PASS", out)
+
 
 if __name__ == "__main__":
     unittest.main()
